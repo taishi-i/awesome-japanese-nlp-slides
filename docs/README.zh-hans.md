@@ -79,7 +79,7 @@
 
 📝 这个搜索技能背后的故事，写在 [日本語NLPの発表スライド560件を整理し、Claude Codeから検索するスキル](https://zenn.dev/taishii/articles/523e4ffc13387d)（日文）。
 
-🌐 企业与个人开发者发布的博客文章，另外整理于[这份文章列表](https://github.com/taishi-i/awesome-japanese-nlp-slides/blob/main/docs/ARTICLES.zh-hans.md)（393 篇）。
+🌐 企业与个人开发者发布的博客文章，另外整理于[这份文章列表](https://github.com/taishi-i/awesome-japanese-nlp-slides/blob/main/docs/ARTICLES.zh-hans.md)（418 篇）。
 
 <details>
 <summary>🎉 最近新增的幻灯片 （点击展开）</summary>
@@ -98,7 +98,7 @@
 **产业应用・实务案例**
 - [専門家に使ってもらうAIプロダクトをつくる - 病院の医事課向けDPCコーディング支援システムの設計と評価](https://speakerdeck.com/hagino3000/building-ai-product-for-expert) - Takashi Nishibayashi（2026-11）
 
-_2026-11-24 更新_
+_2026-11-29 更新_
 
 </details>
 

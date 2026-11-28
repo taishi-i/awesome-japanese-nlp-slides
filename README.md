@@ -79,7 +79,7 @@ Once installed, pass a keyword or a natural language question to the `search` sk
 
 📝 The story behind this search skill is written up in [日本語NLPの発表スライド560件を整理し、Claude Codeから検索するスキル](https://zenn.dev/taishii/articles/523e4ffc13387d) (Japanese).
 
-🌐 Blog posts and web articles from companies and individual developers are collected separately in [this article list](https://github.com/taishi-i/awesome-japanese-nlp-slides/blob/main/docs/ARTICLES.en.md) (393 entries).
+🌐 Blog posts and web articles from companies and individual developers are collected separately in [this article list](https://github.com/taishi-i/awesome-japanese-nlp-slides/blob/main/docs/ARTICLES.en.md) (418 entries).
 
 <details>
 <summary>🎉 The Latest Additions (click to expand)</summary>
@@ -98,7 +98,7 @@ Decks added to this list in the last 7 days. Each one stays here for 7 days from
 **Industry Applications & Case Studies**
 - [専門家に使ってもらうAIプロダクトをつくる - 病院の医事課向けDPCコーディング支援システムの設計と評価](https://speakerdeck.com/hagino3000/building-ai-product-for-expert) - Takashi Nishibayashi (2026-11)
 
-_Updated on 2026-11-24_
+_Updated on 2026-11-29_
 
 </details>
 

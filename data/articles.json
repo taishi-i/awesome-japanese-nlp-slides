@@ -4,6 +4,13 @@
   "blurb": "自然言語処理そのものを俯瞰したい人が最初に読む記事。",
   "entries": [
    {
+    "title": "日本語NLPのリソース1,581件を「探して・比べて・試せる」サイトを公開しました",
+    "url": "https://zenn.dev/taishii/articles/3ccf1605973a61",
+    "author": "taishi-i",
+    "date": "2026-11-25",
+    "added": "2026-11-28"
+   },
+   {
     "title": "日本語で読める自然言語処理の参考書まとめ",
     "url": "https://komachi.hatenablog.com/entry/20131228/p1",
     "author": "小町守（武蔵野日記）",
@@ -132,6 +139,20 @@
   "section": "日本語の基礎解析（形態素解析・構文解析）",
   "blurb": "形態素解析・係り受け解析の仕組みを手を動かして理解する記事。",
   "entries": [
+   {
+    "title": "辞書を使わずに青空文庫の文章を文節に区切る機械学習モデル（線形の点予測で F1 0.988）",
+    "url": "https://zenn.dev/yyyamazaki/articles/d954f461e34e61",
+    "author": "yyyamazaki",
+    "date": "2026-11-26",
+    "added": "2026-11-28"
+   },
+   {
+    "title": "形態素解析器は「ふりがなを振る」より「振られたふりがなを疑う」のに使った方が良かった",
+    "url": "https://zenn.dev/faanau/articles/verify-dont-generate-furigana",
+    "author": "faanau",
+    "date": "2026-11-24",
+    "added": "2026-11-28"
+   },
    {
     "title": "日本語字幕を文節で改行する（Python + Janome、そのまま動く 90 行）",
     "url": "https://qiita.com/yosuga-sugita/items/f4b358b7d2f7d3c88d48",
@@ -321,6 +342,13 @@
   "blurb": "IMEやかな漢字変換エンジンの自作記録。",
   "entries": [
    {
+    "title": "Mozc にローカル LLM を足して、前の文を読む日本語入力を作った",
+    "url": "https://zenn.dev/stemstudio/articles/a36b88fe61c397",
+    "author": "stemstudio",
+    "date": "2026-11-24",
+    "added": "2026-11-28"
+   },
+   {
     "title": "日本語入力システムSumibiの開発 part35: ベンチマークを日常の文章に近づけたら、LLMはどう崩れたか",
     "url": "https://zenn.dev/kiyoka/articles/japanese-input-method-sumibi-35",
     "author": "kiyoka",
@@ -407,6 +435,13 @@
   "section": "単語・文の分散表現",
   "blurb": "単語埋め込み・分散表現の仕組みと活用の解説記事。",
   "entries": [
+   {
+    "title": "日本語RAGで似た誤根拠を拾うのはいつか。埋め込みモデルを同じ架空データで比べる",
+    "url": "https://qiita.com/YushiYamamoto/items/9b57c7fb633c68a93bfd",
+    "author": "YushiYamamoto",
+    "date": "2026-11-27",
+    "added": "2026-11-28"
+   },
    {
     "title": "iPhoneで動く日本語意味検索 — Core ML版 ruri-v3 は Apple 標準モデルより古典に強い",
     "url": "https://zenn.dev/masahiroid/articles/496dae611c1315",
@@ -643,6 +678,13 @@
   "section": "日本語LLMの開発（事前学習・コーパス構築）",
   "blurb": "日本語LLMを実際に開発したチームの知見と、事前学習の技術記事まとめ。",
   "entries": [
+   {
+    "title": "Sakana Namazu Small",
+    "url": "https://sakana.ai/namazu-small/",
+    "author": "Sakana AI",
+    "date": "2026-11-25",
+    "added": "2026-11-28"
+   },
    {
     "title": "金融特化型の小規模言語モデルPLaMo 3.0 Finの開発",
     "url": "https://www.preferred.jp/ja/blog/tech/plamo-3-fin-development",
@@ -957,6 +999,13 @@
   "blurb": "vLLMや量子化を使った推論高速化の実践記事。",
   "entries": [
    {
+    "title": "[plamo-3-translate]XDNA1 NPUとH100で推論するなら多分これが一番速いと思います",
+    "url": "https://qiita.com/nilpe/items/1ab3e0a2d492d23edde6",
+    "author": "nilpe",
+    "date": "2026-11-27",
+    "added": "2026-11-28"
+   },
+   {
     "title": "ローカルLLM入門",
     "url": "https://zenn.dev/port_inc/articles/ff974c7456f4db",
     "author": "Tesla（ポート株式会社）",
@@ -1091,6 +1140,20 @@
   "section": "評価・ベンチマーク",
   "blurb": "JGLUEなど日本語LLMの評価手法・ベンチマークの解説記事。",
   "entries": [
+   {
+    "title": "評価基準と現場の慣習が食い違うとき、注記を足すとLLM判定器はどう変わるか ― 999件と未見の300件で確かめた",
+    "url": "https://zenn.dev/quent/articles/0a29761c6d2cb9",
+    "author": "quent",
+    "date": "2026-11-27",
+    "added": "2026-11-28"
+   },
+   {
+    "title": "AI Agentを用いたSCP観測日誌ベンチマークの自動作成（と検証）",
+    "url": "https://zenn.dev/holy_fox/articles/07d9a0537db3bf",
+    "author": "ほーりーふぉっくす",
+    "date": "2026-11-25",
+    "added": "2026-11-28"
+   },
    {
     "title": "LLM の長期記憶ベンチマーク LongMemEval を、直訳せずに日本の暮らしに合わせて作り直して LongMemEval-JA を公開しました",
     "url": "https://qiita.com/hisashi-ito/items/e18a4bc402f9cc2de165",
@@ -1418,6 +1481,27 @@
   "blurb": "RAGの仕組みをゼロから実装して学ぶ記事。",
   "entries": [
    {
+    "title": "Cloudflareだけで日本語RAGを作って、22問で測りながら直してみた",
+    "url": "https://zenn.dev/kazuki_okura/articles/cloudflare-japanese-hybrid-rag",
+    "author": "kazuki_okura",
+    "date": "2026-11-26",
+    "added": "2026-11-28"
+   },
+   {
+    "title": "日本の現行法令23.9万条でRAG・検索学習データセットを作って公開しました",
+    "url": "https://zenn.dev/gababa63/articles/a19e7f98de1fec",
+    "author": "gababa63",
+    "date": "2026-11-26",
+    "added": "2026-11-28"
+   },
+   {
+    "title": "Corpus2Skillに近づけた「階層ナビゲーション型RAG」と、ベクトルDB版RAGを「どの段階で失敗したか」まで比べてみた",
+    "url": "https://zenn.dev/aifnishina/articles/133752ce2d97ad",
+    "author": "nishina（株式会社メンバーズ）",
+    "date": "2026-11-25",
+    "added": "2026-11-28"
+   },
+   {
     "title": "『坊っちゃん』でゼロから作って理解するGraphRAG：自作実装からMicrosoft GraphRAGとの3方式比較まで",
     "url": "https://qiita.com/koji0705/items/543b8d93c9373534e1a2",
     "author": "koji0705",
@@ -1617,6 +1701,13 @@
   "blurb": "プロンプトの設計・管理など、LLMプロダクト開発の実務記事。",
   "entries": [
    {
+    "title": "日本語の出力費用は単価表の差より開く。Claude Sonnet 5.5 は Gemini 4 Hydrogen の推計2.4倍",
+    "url": "https://zenn.dev/kumukumu/articles/japanese-output-cost-by-tokens",
+    "author": "kumukumu",
+    "date": "2026-11-27",
+    "added": "2026-11-28"
+   },
+   {
     "title": "同じ内容でも言語でトークン数は何倍違う？日本語・中国語・韓国語・タイ語を6つのトークナイザーで比べてみた",
     "url": "https://zenn.dev/aiforall/articles/5069b7c19696bf",
     "author": "nishina（株式会社メンバーズ）",
@@ -1754,6 +1845,20 @@
   "section": "LLM の安全性・セキュリティ",
   "blurb": "プロンプトインジェクションなどLLM特有の脅威と対策の記事。",
   "entries": [
+   {
+    "title": "【Model Armor】信頼度 HIGH と MEDIUM で何が変わる？日本語プロンプトと長文の検査を REST API で検証してみた！",
+    "url": "https://qiita.com/bbroki/items/01e2642fb677af2e11ca",
+    "author": "bbroki",
+    "date": "2026-11-25",
+    "added": "2026-11-28"
+   },
+   {
+    "title": "金融ガードレールモデルFinGuard-Input-310Mの公開",
+    "url": "https://zenn.dev/alfredplpl/articles/2101640c3ee4c2",
+    "author": "尾崎（株式会社Elith）",
+    "date": "2026-11-24",
+    "added": "2026-11-28"
+   },
    {
     "title": "日本語プロンプトインジェクション検知モデルを公開した（攻撃発見率0.930、誤検出率0.44%）",
     "url": "https://zenn.dev/jpopendata/articles/2cc6a3888fc645",
@@ -1988,6 +2093,13 @@
   "blurb": "トピックモデルなどテキストマイニング手法の実践記事。",
   "entries": [
    {
+    "title": "Sarashina3 embedding を利用した Wikipedia 記事のクラスタリング",
+    "url": "https://www.sbintuitions.co.jp/blog/entry/2026/11/26/170000",
+    "author": "林悠大（SB Intuitions）",
+    "date": "2026-11-26",
+    "added": "2026-11-28"
+   },
+   {
     "title": "「求める人物像」をLLMで抽出。Embeddingとクラスタリングで件数を数えてみた",
     "url": "https://qiita.com/badorisu0555/items/4626207dad9911dc95d4",
     "author": "badorisu0555",
@@ -2033,6 +2145,13 @@
   "section": "情報抽出・固有表現・アノテーション",
   "blurb": "固有表現抽出（NER）のデータセットと実装の記事。",
   "entries": [
+   {
+    "title": "日本語の個人情報を検出・匿名化する Python ライブラリ「privacy-masker」を公開しました",
+    "url": "https://zenn.dev/na225/articles/af7720ac083f00",
+    "author": "na225",
+    "date": "2026-11-27",
+    "added": "2026-11-28"
+   },
    {
     "title": "日本語の個人情報を自動で検出・マスクする小さなモデルを公開した（F1 0.977、誤検出0件）",
     "url": "https://zenn.dev/jpopendata/articles/a945ebb60ae7ab",
@@ -2103,6 +2222,13 @@
   "section": "文書処理・OCR",
   "blurb": "帳票・請求書などをAI-OCRやLLMでデータ化する記事。",
   "entries": [
+   {
+    "title": "[俺のターン！]Amazon Textract Insightsで遊戯王カードを分類・抽出してみた",
+    "url": "https://qiita.com/kikuziro/items/7a4c618b1ded3350870f",
+    "author": "kikuziro",
+    "date": "2026-11-24",
+    "added": "2026-11-28"
+   },
    {
     "title": "日本のレシートを自宅PCでOCRする：15構成を実レシート11枚で比べた",
     "url": "https://zenn.dev/chaki/articles/4545be3475fdb4",
@@ -2241,6 +2367,20 @@
   "section": "機械翻訳",
   "blurb": "機械翻訳モデルの開発・自作の記事。",
   "entries": [
+   {
+    "title": "小規模翻訳モデルの蒸留手法の比較検討",
+    "url": "https://www.preferred.jp/ja/blog/tech/translate-distill",
+    "author": "品川健太郎（Preferred Networks）",
+    "date": "2026-11-25",
+    "added": "2026-11-28"
+   },
+   {
+    "title": "複数参照訳を用いた翻訳評価指標の検討",
+    "url": "https://www.preferred.jp/ja/blog/tech/translation-eval",
+    "author": "大原考道（Preferred Networks）",
+    "date": "2026-11-20",
+    "added": "2026-11-28"
+   },
    {
     "title": "「草」を \"Grass\" と訳さない：ゲーム内チャットを Workers AI の LLM で翻訳する",
     "url": "https://zenn.dev/tsukaima_kobo/articles/45c73cee00f0bd",
@@ -2388,6 +2528,20 @@
   "section": "音声認識・音声処理",
   "blurb": "Whisperなど音声認識モデルの検証・活用記事。",
   "entries": [
+   {
+    "title": "LT のライブ字幕を、登壇前のスライドで技術用語に強くする（AmiVoice API）",
+    "url": "https://zenn.dev/ponyo877/articles/117c1fc0728161",
+    "author": "ponyo877",
+    "date": "2026-11-27",
+    "added": "2026-11-28"
+   },
+   {
+    "title": "日本語 ASR を音声対話向けに追加学習して公開：相づちの取りこぼしと雑音での幻聴を減らす",
+    "url": "https://engineering.dena.com/blog/2026/11/asr-finetuning-voice-dialogue/",
+    "author": "吉田（DeNA）",
+    "date": "2026-11-26",
+    "added": "2026-11-28"
+   },
    {
     "title": "日本語ASR句読点復元モデルを公開した（実ASRベンチF1 0.888、Whisper単体0.606）",
     "url": "https://zenn.dev/jpopendata/articles/3c412512f68be8",
@@ -2629,6 +2783,20 @@
   "blurb": "音声対話AIの開発・評価に関する実務記事。",
   "entries": [
    {
+    "title": "KikuviのAIインタビュアーをLLMで評価する仕組み",
+    "url": "https://zenn.dev/takuoko/articles/b525bf765fe355",
+    "author": "大越（Kikuvi）",
+    "date": "2026-11-26",
+    "added": "2026-11-28"
+   },
+   {
+    "title": "Haru-4B: 低遅延・多言語の全二重連続音声対話基盤モデル",
+    "url": "https://blog.higurashi.ai/melte/haru4b-ja/",
+    "author": "higurashi",
+    "date": "2026-11-13",
+    "added": "2026-11-28"
+   },
+   {
     "title": "ゼロから作ったMamba3言語モデルを日本語で話せる全二重音声対話モデルに拡張するまで",
     "url": "https://zenn.dev/taaroo/articles/47f8d1ac55d4af",
     "author": "Taro",
@@ -2687,6 +2855,13 @@
   "section": "生成・要約・校正",
   "blurb": "文章生成・要約・校正を自動化する実装記事。",
   "entries": [
+   {
+    "title": "日本語ModernBERTをベースモデルとした日本語誤字脱字検出モデルの開発",
+    "url": "https://www.sbintuitions.co.jp/blog/entry/2026/11/25/170000",
+    "author": "平河（SB Intuitions）",
+    "date": "2026-11-25",
+    "added": "2026-11-28"
+   },
    {
     "title": "国産モデル sarashina3-mini は日本語の推敲で何を変えるのか？",
     "url": "https://zenn.dev/algoartis/articles/03ca12150ccbee",
