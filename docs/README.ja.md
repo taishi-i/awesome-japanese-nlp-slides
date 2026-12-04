@@ -11,7 +11,7 @@
 日本語の自然言語処理（NLP）に関する発表スライドを集めた厳選リストです。
 学会チュートリアル、大学講義、OSS 開発者による技術解説、企業の実践事例などをトピック別に整理しています。
 
-886 件の資料を 32 カテゴリに分類しています。
+893 件の資料を 32 カテゴリに分類しています。
 
 > [!NOTE]
 > このリストは日々更新中です。新しいスライドを随時追加しています。
@@ -55,7 +55,7 @@
 
 ## 🔍 Claude Code から検索する
 
-このリストの資料 886 件を Claude Code から検索できるプラグインを用意しています。
+このリストの資料 893 件を Claude Code から検索できるプラグインを用意しています。
 
 ```
 /plugin marketplace add taishi-i/awesome-japanese-nlp-slides
@@ -77,26 +77,31 @@
 
 📝 [日本語NLPの発表スライド560件を整理し、Claude Codeから検索するスキル](https://zenn.dev/taishii/articles/523e4ffc13387d) で、この検索スキルを作った経緯を解説しています。
 
-🌐 企業や個人開発者が公開しているブログ記事・技術記事は[こちらの記事一覧](https://github.com/taishi-i/awesome-japanese-nlp-slides/blob/main/docs/ARTICLES.ja.md)に別途まとめています（418 件）。
+🌐 企業や個人開発者が公開しているブログ記事・技術記事は[こちらの記事一覧](https://github.com/taishi-i/awesome-japanese-nlp-slides/blob/main/docs/ARTICLES.ja.md)に別途まとめています（453 件）。
 
 <details>
 <summary>🎉 最近追加されたスライド （クリックで開く）</summary>
 
 このリストに直近7日以内に追加されたスライドです。追加された日から7日間、ここに表示されます。
 
+**ファインチューニング・事後学習**
+- [【人工知能・深層学習】論文紹介：CODI: Compressing Chain-of-Thought into Continuous Space via Self-Distillation](https://www.docswell.com/s/8328889256/5X28GX-2026-12-04-205201) - Taki lab.（2026-12）
+- [【人工知能・深層学習】論文紹介：When the Strongest Teacher Is Not the Best Teacher: Student-Centric Answer Selection](https://www.docswell.com/s/8328889256/5PR6Y1-2026-12-04-204930) - Taki lab.（2026-12）
+
+**LLM の推論最適化・サービング**
+- [KV Cache Deep Dive](https://speakerdeck.com/nttcom/kv-cache-deep-dive) - NTT docomo Business（2026-12）
+
 **検索・RAG**
-- [莫大な物量を支えるログシステム「RELog」の設計と実装／10年分の知見へのアクセスをLLMで実現する「REAssistAI」 \[RE:2026 2026年10月2日登壇\]](https://www.docswell.com/s/CAPCOM_RandD/KL3Y9Q-RE2026-WEST-5) - カプコン技研（2026-11）
+- [【人工知能・深層学習】論文紹介：Finetune-RAG: Fine-Tuning Language Models to Resist Hallucination in Retrieval-Augmented Generation](https://www.docswell.com/s/8328889256/ZL3M9P-2026-12-04-203657) - Taki lab.（2026-12）
+- [\[IR Reading 2026秋 論文紹介\] Are LLM-Based Retrievers Worth Their Cost? An Empirical Study of Efficiency, Robustness, and Reasoning Overhead (SIGIR 2026) /IR-Reading-2026-Fall](https://speakerdeck.com/koheishinden/ir-reading-2026-fall) - Kohei Shinden（2026-11）
 
-**AI エージェント・MCP**
-- [AIエージェントの「テストは通るのに本番で壊れる」を減らす](https://speakerdeck.com/shibuiwilliam/agent-eval-talk-dot-pptx) - shibuiwilliam（2026-11）
+**LLM の安全性・セキュリティ**
+- [ログに書かれた一文でAIトリアージは騙せるか ― 攻撃者が書けるログとCSIRTの判断](https://speakerdeck.com/yama3133/nca-2026-editable) - Yuuki Yamashita（2026-12）
 
-**生成・要約・校正**
-- [LLMごとの文章力を測ってみた話](https://speakerdeck.com/yoshimura_datam/05-llm-goto-no-bunshouryoku-o-haka-te-mita-hanashi) - よしむら＠データマネジメント担当（2026-11）
+**マルチモーダル・Vision-and-Language**
+- [【202611】VLMには画像エンコーダが実は不要だった件について](https://speakerdeck.com/mickey_0226/202612-satou-ken-rinkou) - 小島瑞貴（2026-11）
 
-**産業応用・実務事例**
-- [専門家に使ってもらうAIプロダクトをつくる - 病院の医事課向けDPCコーディング支援システムの設計と評価](https://speakerdeck.com/hagino3000/building-ai-product-for-expert) - Takashi Nishibayashi（2026-11）
-
-_2026-11-29 時点_
+_2026-12-05 時点_
 
 </details>
 
@@ -387,6 +392,8 @@ LLM 全体を俯瞰する解説・招待講演。
 
 既存モデルを目的に合わせて調整する手法。
 
+- [【人工知能・深層学習】論文紹介：CODI: Compressing Chain-of-Thought into Continuous Space via Self-Distillation](https://www.docswell.com/s/8328889256/5X28GX-2026-12-04-205201) - Taki lab.（2026-12）
+- [【人工知能・深層学習】論文紹介：When the Strongest Teacher Is Not the Best Teacher: Student-Centric Answer Selection](https://www.docswell.com/s/8328889256/5PR6Y1-2026-12-04-204930) - Taki lab.（2026-12）
 - [Nagoya NLP ACL reading seminar 2026 kinoshita](https://speakerdeck.com/dieverwandlungtk/nagoya-nlp-acl-reading-seminar-2026-kinoshita) - Takato Kinoshita（2026-09）
 - [【Paper&Hacks vol.98】医療LLM事後学習：RL系とPinpointTuningの実験記録](https://www.docswell.com/s/matsuo-lab_llm/KJWR7M-Paper&HacksVol.98) - 松尾研LLMコミュニティ（2026-09）
 - [最先端NLP勉強会2026\_Self-Distillation\_Enables\_Continual\_Learning](https://speakerdeck.com/koki_itai/snlp2026-koki-itai) - Koki Itai（2026-08）
@@ -419,6 +426,7 @@ LLM 全体を俯瞰する解説・招待講演。
 
 学習したモデルを速く・安く動かすための量子化、蒸留、推論基盤の話。
 
+- [KV Cache Deep Dive](https://speakerdeck.com/nttcom/kv-cache-deep-dive) - NTT docomo Business（2026-12）
 - [ぽこまち：DeepSeek 4.0 Flashの推論パフォーマンス改善](https://speakerdeck.com/sonoda_mj/po-komachi-deepseek-4-0-flash-no-suiron-pafomansu-kaizen) - そのだ（2026-10）
 - [Benchmarking Disaggregated Serving on vLLM + Dynamo with a Real Coding-Agent Workload](https://speakerdeck.com/nttcom/benchmarking-disaggregated-serving-on-vllm-plus-dynamo-with-a-real-coding-agent-workload) - NTT docomo Business（2026-10）
 - [【Paper&Hacks vol.100】決定論的推論](https://www.docswell.com/s/matsuo-lab_llm/ZJWY91-Paper&HacksVol.100) - 松尾研LLMコミュニティ（2026-09）
@@ -529,6 +537,8 @@ LLM 全体を俯瞰する解説・招待講演。
 
 検索拡張生成（RAG）の設計・改善・評価。
 
+- [【人工知能・深層学習】論文紹介：Finetune-RAG: Fine-Tuning Language Models to Resist Hallucination in Retrieval-Augmented Generation](https://www.docswell.com/s/8328889256/ZL3M9P-2026-12-04-203657) - Taki lab.（2026-12）
+- [\[IR Reading 2026秋 論文紹介\] Are LLM-Based Retrievers Worth Their Cost? An Empirical Study of Efficiency, Robustness, and Reasoning Overhead (SIGIR 2026) /IR-Reading-2026-Fall](https://speakerdeck.com/koheishinden/ir-reading-2026-fall) - Kohei Shinden（2026-11）
 - [莫大な物量を支えるログシステム「RELog」の設計と実装／10年分の知見へのアクセスをLLMで実現する「REAssistAI」 \[RE:2026 2026年10月2日登壇\]](https://www.docswell.com/s/CAPCOM_RandD/KL3Y9Q-RE2026-WEST-5) - カプコン技研（2026-11）
 - [BacklogのRAG 今ならこう作る - S3 Vectorsと自前パイプラインの勘所](https://speakerdeck.com/revsystem/2026-10-23-aws-community-builders-meetup-kyushu-2026) - Tsuyoshi Yamasaki（2026-10）
 - [【Paper&Hacks vol.99】RAGの基盤を固めよう 〜 評価／検索システム／データ前処理 〜](https://www.docswell.com/s/matsuo-lab_llm/Z4NRNL-Paper&HacksVol.99) - 松尾研LLMコミュニティ（2026-09）
@@ -675,6 +685,7 @@ LLM に道具を使わせるエージェントの設計・評価・運用と、M
 
 プロンプトインジェクションなどの攻撃と防御、ガードレール、AI セーフティの技術的論点。
 
+- [ログに書かれた一文でAIトリアージは騙せるか ― 攻撃者が書けるログとCSIRTの判断](https://speakerdeck.com/yama3133/nca-2026-editable) - Yuuki Yamashita（2026-12）
 - [LLMをConfidential VMで動かす話](https://speakerdeck.com/lycorptech_jp/20261104a) - LINEヤフーTech (LY Corporation Tech)（2026-11）
 - [AI Safety, Seen Through Its Questions](https://speakerdeck.com/kanekomasahiro/ai-safety-seen-through-its-questions) - Masahiro Kaneko（2026-10）
 - [多層防御と最⼩権限で実現する、安全なAIエージェント設計パターン](https://speakerdeck.com/lycorptech_jp/20260908a) - LINEヤフーTech (LY Corporation Tech)（2026-09）
@@ -900,6 +911,7 @@ LLM に道具を使わせるエージェントの設計・評価・運用と、M
 
 画像と言語をつなぐモデルの研究開発と、VLM をプロダクトに組み込んだ事例。
 
+- [【202611】VLMには画像エンコーダが実は不要だった件について](https://speakerdeck.com/mickey_0226/202612-satou-ken-rinkou) - 小島瑞貴（2026-11）
 - [Adapting MLLMs for Nuanced Video Retrieval(ECCV2026)](https://speakerdeck.com/yokokawa_shunsuke/adapting-mllms-for-nuanced-video-retrieval-eccv2026) - yokokawa shunsuke（2026-10）
 - [\[EMNLP26\] RIGEL: Self-Distilled Score Adaptation for Image and Video Captioning Evaluation](https://speakerdeck.com/keio_smilab/emnlp26-rigel-self-distilled-score-adaptation-for-image-and-video-captioning-evaluation) - Semantic Machine Intelligence Lab., Keio Univ.（2026-10）
 - [When Token Pruning is Worse than Random: Understanding Visual Token Information in VLLMs](https://speakerdeck.com/sansantech/260829) - SansanTech（2026-08）

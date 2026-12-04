@@ -1730,6 +1730,22 @@
   "blurb": "既存モデルを目的に合わせて調整する手法。",
   "entries": [
    {
+    "title": "【人工知能・深層学習】論文紹介：CODI: Compressing Chain-of-Thought into Continuous Space via Self-Distillation",
+    "url": "https://www.docswell.com/s/8328889256/5X28GX-2026-12-04-205201",
+    "author": "Taki lab.",
+    "date": "2026-12-04",
+    "source": "docswell",
+    "added": "2026-12-05"
+   },
+   {
+    "title": "【人工知能・深層学習】論文紹介：When the Strongest Teacher Is Not the Best Teacher: Student-Centric Answer Selection",
+    "url": "https://www.docswell.com/s/8328889256/5PR6Y1-2026-12-04-204930",
+    "author": "Taki lab.",
+    "date": "2026-12-04",
+    "source": "docswell",
+    "added": "2026-12-05"
+   },
+   {
     "title": "Nagoya NLP ACL reading seminar 2026 kinoshita",
     "url": "https://speakerdeck.com/dieverwandlungtk/nagoya-nlp-acl-reading-seminar-2026-kinoshita",
     "author": "Takato Kinoshita",
@@ -1942,6 +1958,14 @@
   "section": "LLM の推論最適化・サービング",
   "blurb": "学習したモデルを速く・安く動かすための量子化、蒸留、推論基盤の話。",
   "entries": [
+   {
+    "title": "KV Cache Deep Dive",
+    "url": "https://speakerdeck.com/nttcom/kv-cache-deep-dive",
+    "author": "NTT docomo Business",
+    "date": "2026-12-01",
+    "source": "speakerdeck",
+    "added": "2026-12-05"
+   },
    {
     "title": "ぽこまち：DeepSeek 4.0 Flashの推論パフォーマンス改善",
     "url": "https://speakerdeck.com/sonoda_mj/po-komachi-deepseek-4-0-flash-no-suiron-pafomansu-kaizen",
@@ -2660,6 +2684,22 @@
   "section": "検索・RAG",
   "blurb": "検索拡張生成（RAG）の設計・改善・評価。",
   "entries": [
+   {
+    "title": "【人工知能・深層学習】論文紹介：Finetune-RAG: Fine-Tuning Language Models to Resist Hallucination in Retrieval-Augmented Generation",
+    "url": "https://www.docswell.com/s/8328889256/ZL3M9P-2026-12-04-203657",
+    "author": "Taki lab.",
+    "date": "2026-12-04",
+    "source": "docswell",
+    "added": "2026-12-05"
+   },
+   {
+    "title": "[IR Reading 2026秋 論文紹介] Are LLM-Based Retrievers Worth Their Cost? An Empirical Study of Efficiency, Robustness, and Reasoning Overhead (SIGIR 2026) /IR-Reading-2026-Fall",
+    "url": "https://speakerdeck.com/koheishinden/ir-reading-2026-fall",
+    "author": "Kohei Shinden",
+    "date": "2026-11-28",
+    "source": "speakerdeck",
+    "added": "2026-12-05"
+   },
    {
     "title": "莫大な物量を支えるログシステム「RELog」の設計と実装／10年分の知見へのアクセスをLLMで実現する「REAssistAI」 [RE:2026 2026年10月2日登壇]",
     "url": "https://www.docswell.com/s/CAPCOM_RandD/KL3Y9Q-RE2026-WEST-5",
@@ -3669,6 +3709,14 @@
   "section": "LLM の安全性・セキュリティ",
   "blurb": "プロンプトインジェクションなどの攻撃と防御、ガードレール、AI セーフティの技術的論点。",
   "entries": [
+   {
+    "title": "ログに書かれた一文でAIトリアージは騙せるか ― 攻撃者が書けるログとCSIRTの判断",
+    "url": "https://speakerdeck.com/yama3133/nca-2026-editable",
+    "author": "Yuuki Yamashita",
+    "date": "2026-12-03",
+    "source": "speakerdeck",
+    "added": "2026-12-05"
+   },
    {
     "title": "LLMをConfidential VMで動かす話",
     "url": "https://speakerdeck.com/lycorptech_jp/20261104a",
@@ -5061,6 +5109,14 @@
   "section": "マルチモーダル・Vision-and-Language",
   "blurb": "画像と言語をつなぐモデルの研究開発と、VLM をプロダクトに組み込んだ事例。",
   "entries": [
+   {
+    "title": "【202611】VLMには画像エンコーダが実は不要だった件について",
+    "url": "https://speakerdeck.com/mickey_0226/202612-satou-ken-rinkou",
+    "author": "小島瑞貴",
+    "date": "2026-11-30",
+    "source": "speakerdeck",
+    "added": "2026-12-05"
+   },
    {
     "title": "Adapting MLLMs for Nuanced Video Retrieval(ECCV2026)",
     "url": "https://speakerdeck.com/yokokawa_shunsuke/adapting-mllms-for-nuanced-video-retrieval-eccv2026",

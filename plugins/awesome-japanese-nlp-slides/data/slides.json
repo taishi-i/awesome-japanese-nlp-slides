@@ -1824,6 +1824,22 @@
   "src": "speakerdeck"
  },
  {
+  "t": "【人工知能・深層学習】論文紹介：CODI: Compressing Chain-of-Thought into Continuous Space via Self-Distillation",
+  "u": "https://www.docswell.com/s/8328889256/5X28GX-2026-12-04-205201",
+  "a": "Taki lab.",
+  "d": "2026-12-04",
+  "s": "ファインチューニング・事後学習",
+  "src": "docswell"
+ },
+ {
+  "t": "【人工知能・深層学習】論文紹介：When the Strongest Teacher Is Not the Best Teacher: Student-Centric Answer Selection",
+  "u": "https://www.docswell.com/s/8328889256/5PR6Y1-2026-12-04-204930",
+  "a": "Taki lab.",
+  "d": "2026-12-04",
+  "s": "ファインチューニング・事後学習",
+  "src": "docswell"
+ },
+ {
   "t": "Nagoya NLP ACL reading seminar 2026 kinoshita",
   "u": "https://speakerdeck.com/dieverwandlungtk/nagoya-nlp-acl-reading-seminar-2026-kinoshita",
   "a": "Takato Kinoshita",
@@ -2037,6 +2053,14 @@
   "a": "もりし",
   "d": "2024-12-19",
   "s": "ファインチューニング・事後学習",
+  "src": "speakerdeck"
+ },
+ {
+  "t": "KV Cache Deep Dive",
+  "u": "https://speakerdeck.com/nttcom/kv-cache-deep-dive",
+  "a": "NTT docomo Business",
+  "d": "2026-12-01",
+  "s": "LLM の推論最適化・サービング",
   "src": "speakerdeck"
  },
  {
@@ -2798,6 +2822,22 @@
   "d": "2014-05-25",
   "s": "全文検索・検索基盤",
   "src": "slideshare"
+ },
+ {
+  "t": "【人工知能・深層学習】論文紹介：Finetune-RAG: Fine-Tuning Language Models to Resist Hallucination in Retrieval-Augmented Generation",
+  "u": "https://www.docswell.com/s/8328889256/ZL3M9P-2026-12-04-203657",
+  "a": "Taki lab.",
+  "d": "2026-12-04",
+  "s": "検索・RAG",
+  "src": "docswell"
+ },
+ {
+  "t": "[IR Reading 2026秋 論文紹介] Are LLM-Based Retrievers Worth Their Cost? An Empirical Study of Efficiency, Robustness, and Reasoning Overhead (SIGIR 2026) /IR-Reading-2026-Fall",
+  "u": "https://speakerdeck.com/koheishinden/ir-reading-2026-fall",
+  "a": "Kohei Shinden",
+  "d": "2026-11-28",
+  "s": "検索・RAG",
+  "src": "speakerdeck"
  },
  {
   "t": "莫大な物量を支えるログシステム「RELog」の設計と実装／10年分の知見へのアクセスをLLMで実現する「REAssistAI」 [RE:2026 2026年10月2日登壇]",
@@ -3845,6 +3885,14 @@
   "a": "Shunsuke KITADA",
   "d": "2026-04-01",
   "s": "AI エージェント・MCP",
+  "src": "speakerdeck"
+ },
+ {
+  "t": "ログに書かれた一文でAIトリアージは騙せるか ― 攻撃者が書けるログとCSIRTの判断",
+  "u": "https://speakerdeck.com/yama3133/nca-2026-editable",
+  "a": "Yuuki Yamashita",
+  "d": "2026-12-03",
+  "s": "LLM の安全性・セキュリティ",
   "src": "speakerdeck"
  },
  {
@@ -5326,6 +5374,14 @@
   "d": "2014-10-06",
   "s": "機械翻訳",
   "src": "slideshare"
+ },
+ {
+  "t": "【202611】VLMには画像エンコーダが実は不要だった件について",
+  "u": "https://speakerdeck.com/mickey_0226/202612-satou-ken-rinkou",
+  "a": "小島瑞貴",
+  "d": "2026-11-30",
+  "s": "マルチモーダル・Vision-and-Language",
+  "src": "speakerdeck"
  },
  {
   "t": "Adapting MLLMs for Nuanced Video Retrieval(ECCV2026)",

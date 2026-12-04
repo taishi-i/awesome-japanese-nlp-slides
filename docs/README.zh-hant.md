@@ -11,7 +11,7 @@
 這是一份精選清單，收錄了日語自然語言處理（NLP）相關的簡報投影片。
 依主題整理了學會的教學演講、大學課程、OSS 開發者的技術解說，以及企業的實務案例。
 
-共收錄 886 份資料，分為 32 個分類。
+共收錄 893 份資料，分為 32 個分類。
 
 投影片標題保留發表時的原文，因此絕大多數為日語。
 
@@ -57,7 +57,7 @@
 
 ## 🔍 從 Claude Code 搜尋
 
-我們提供了外掛，讓你可以從 Claude Code 搜尋本清單收錄的 886 份資料。
+我們提供了外掛，讓你可以從 Claude Code 搜尋本清單收錄的 893 份資料。
 
 ```
 /plugin marketplace add taishi-i/awesome-japanese-nlp-slides
@@ -79,26 +79,31 @@
 
 📝 這個搜尋技能背後的故事，寫在 [日本語NLPの発表スライド560件を整理し、Claude Codeから検索するスキル](https://zenn.dev/taishii/articles/523e4ffc13387d)（日文）。
 
-🌐 企業與個人開發者發布的部落格文章，另外整理於[這份文章清單](https://github.com/taishi-i/awesome-japanese-nlp-slides/blob/main/docs/ARTICLES.zh-hant.md)（418 篇）。
+🌐 企業與個人開發者發布的部落格文章，另外整理於[這份文章清單](https://github.com/taishi-i/awesome-japanese-nlp-slides/blob/main/docs/ARTICLES.zh-hant.md)（453 篇）。
 
 <details>
 <summary>🎉 最近新增的投影片 （點擊展開）</summary>
 
 這是最近 7 天內加入本清單的投影片。自加入之日起，會在此顯示 7 天。
 
+**微調・後訓練**
+- [【人工知能・深層学習】論文紹介：CODI: Compressing Chain-of-Thought into Continuous Space via Self-Distillation](https://www.docswell.com/s/8328889256/5X28GX-2026-12-04-205201) - Taki lab.（2026-12）
+- [【人工知能・深層学習】論文紹介：When the Strongest Teacher Is Not the Best Teacher: Student-Centric Answer Selection](https://www.docswell.com/s/8328889256/5PR6Y1-2026-12-04-204930) - Taki lab.（2026-12）
+
+**LLM 的推論最佳化・服務部署**
+- [KV Cache Deep Dive](https://speakerdeck.com/nttcom/kv-cache-deep-dive) - NTT docomo Business（2026-12）
+
 **檢索・RAG**
-- [莫大な物量を支えるログシステム「RELog」の設計と実装／10年分の知見へのアクセスをLLMで実現する「REAssistAI」 \[RE:2026 2026年10月2日登壇\]](https://www.docswell.com/s/CAPCOM_RandD/KL3Y9Q-RE2026-WEST-5) - カプコン技研（2026-11）
+- [【人工知能・深層学習】論文紹介：Finetune-RAG: Fine-Tuning Language Models to Resist Hallucination in Retrieval-Augmented Generation](https://www.docswell.com/s/8328889256/ZL3M9P-2026-12-04-203657) - Taki lab.（2026-12）
+- [\[IR Reading 2026秋 論文紹介\] Are LLM-Based Retrievers Worth Their Cost? An Empirical Study of Efficiency, Robustness, and Reasoning Overhead (SIGIR 2026) /IR-Reading-2026-Fall](https://speakerdeck.com/koheishinden/ir-reading-2026-fall) - Kohei Shinden（2026-11）
 
-**AI 智慧代理・MCP**
-- [AIエージェントの「テストは通るのに本番で壊れる」を減らす](https://speakerdeck.com/shibuiwilliam/agent-eval-talk-dot-pptx) - shibuiwilliam（2026-11）
+**LLM 的安全性・安全防護**
+- [ログに書かれた一文でAIトリアージは騙せるか ― 攻撃者が書けるログとCSIRTの判断](https://speakerdeck.com/yama3133/nca-2026-editable) - Yuuki Yamashita（2026-12）
 
-**生成・摘要・校對**
-- [LLMごとの文章力を測ってみた話](https://speakerdeck.com/yoshimura_datam/05-llm-goto-no-bunshouryoku-o-haka-te-mita-hanashi) - よしむら＠データマネジメント担当（2026-11）
+**多模態・視覺與語言**
+- [【202611】VLMには画像エンコーダが実は不要だった件について](https://speakerdeck.com/mickey_0226/202612-satou-ken-rinkou) - 小島瑞貴（2026-11）
 
-**產業應用・實務案例**
-- [専門家に使ってもらうAIプロダクトをつくる - 病院の医事課向けDPCコーディング支援システムの設計と評価](https://speakerdeck.com/hagino3000/building-ai-product-for-expert) - Takashi Nishibayashi（2026-11）
-
-_2026-11-29 更新_
+_2026-12-05 更新_
 
 </details>
 
@@ -389,6 +394,8 @@ BERT 之後的預訓練模型，以及 Transformer 的解說資料。
 
 依照目的調整既有模型的各種方法。
 
+- [【人工知能・深層学習】論文紹介：CODI: Compressing Chain-of-Thought into Continuous Space via Self-Distillation](https://www.docswell.com/s/8328889256/5X28GX-2026-12-04-205201) - Taki lab.（2026-12）
+- [【人工知能・深層学習】論文紹介：When the Strongest Teacher Is Not the Best Teacher: Student-Centric Answer Selection](https://www.docswell.com/s/8328889256/5PR6Y1-2026-12-04-204930) - Taki lab.（2026-12）
 - [Nagoya NLP ACL reading seminar 2026 kinoshita](https://speakerdeck.com/dieverwandlungtk/nagoya-nlp-acl-reading-seminar-2026-kinoshita) - Takato Kinoshita（2026-09）
 - [【Paper&Hacks vol.98】医療LLM事後学習：RL系とPinpointTuningの実験記録](https://www.docswell.com/s/matsuo-lab_llm/KJWR7M-Paper&HacksVol.98) - 松尾研LLMコミュニティ（2026-09）
 - [最先端NLP勉強会2026\_Self-Distillation\_Enables\_Continual\_Learning](https://speakerdeck.com/koki_itai/snlp2026-koki-itai) - Koki Itai（2026-08）
@@ -421,6 +428,7 @@ BERT 之後的預訓練模型，以及 Transformer 的解說資料。
 
 讓訓練好的模型跑得更快、更省的量化、蒸餾與推論基礎架構。
 
+- [KV Cache Deep Dive](https://speakerdeck.com/nttcom/kv-cache-deep-dive) - NTT docomo Business（2026-12）
 - [ぽこまち：DeepSeek 4.0 Flashの推論パフォーマンス改善](https://speakerdeck.com/sonoda_mj/po-komachi-deepseek-4-0-flash-no-suiron-pafomansu-kaizen) - そのだ（2026-10）
 - [Benchmarking Disaggregated Serving on vLLM + Dynamo with a Real Coding-Agent Workload](https://speakerdeck.com/nttcom/benchmarking-disaggregated-serving-on-vllm-plus-dynamo-with-a-real-coding-agent-workload) - NTT docomo Business（2026-10）
 - [【Paper&Hacks vol.100】決定論的推論](https://www.docswell.com/s/matsuo-lab_llm/ZJWY91-Paper&HacksVol.100) - 松尾研LLMコミュニティ（2026-09）
@@ -531,6 +539,8 @@ BERT 之後的預訓練模型，以及 Transformer 的解說資料。
 
 檢索增強生成（RAG）的設計、改善與評測。
 
+- [【人工知能・深層学習】論文紹介：Finetune-RAG: Fine-Tuning Language Models to Resist Hallucination in Retrieval-Augmented Generation](https://www.docswell.com/s/8328889256/ZL3M9P-2026-12-04-203657) - Taki lab.（2026-12）
+- [\[IR Reading 2026秋 論文紹介\] Are LLM-Based Retrievers Worth Their Cost? An Empirical Study of Efficiency, Robustness, and Reasoning Overhead (SIGIR 2026) /IR-Reading-2026-Fall](https://speakerdeck.com/koheishinden/ir-reading-2026-fall) - Kohei Shinden（2026-11）
 - [莫大な物量を支えるログシステム「RELog」の設計と実装／10年分の知見へのアクセスをLLMで実現する「REAssistAI」 \[RE:2026 2026年10月2日登壇\]](https://www.docswell.com/s/CAPCOM_RandD/KL3Y9Q-RE2026-WEST-5) - カプコン技研（2026-11）
 - [BacklogのRAG 今ならこう作る - S3 Vectorsと自前パイプラインの勘所](https://speakerdeck.com/revsystem/2026-10-23-aws-community-builders-meetup-kyushu-2026) - Tsuyoshi Yamasaki（2026-10）
 - [【Paper&Hacks vol.99】RAGの基盤を固めよう 〜 評価／検索システム／データ前処理 〜](https://www.docswell.com/s/matsuo-lab_llm/Z4NRNL-Paper&HacksVol.99) - 松尾研LLMコミュニティ（2026-09）
@@ -677,6 +687,7 @@ BERT 之後的預訓練模型，以及 Transformer 的解說資料。
 
 提示詞注入等攻擊手法與防禦、護欄機制，以及 AI 安全的技術論點。
 
+- [ログに書かれた一文でAIトリアージは騙せるか ― 攻撃者が書けるログとCSIRTの判断](https://speakerdeck.com/yama3133/nca-2026-editable) - Yuuki Yamashita（2026-12）
 - [LLMをConfidential VMで動かす話](https://speakerdeck.com/lycorptech_jp/20261104a) - LINEヤフーTech (LY Corporation Tech)（2026-11）
 - [AI Safety, Seen Through Its Questions](https://speakerdeck.com/kanekomasahiro/ai-safety-seen-through-its-questions) - Masahiro Kaneko（2026-10）
 - [多層防御と最⼩権限で実現する、安全なAIエージェント設計パターン](https://speakerdeck.com/lycorptech_jp/20260908a) - LINEヤフーTech (LY Corporation Tech)（2026-09）
@@ -902,6 +913,7 @@ BERT 之後的預訓練模型，以及 Transformer 的解說資料。
 
 連接影像與語言的模型研究開發，以及把 VLM 裝進產品的實務案例。
 
+- [【202611】VLMには画像エンコーダが実は不要だった件について](https://speakerdeck.com/mickey_0226/202612-satou-ken-rinkou) - 小島瑞貴（2026-11）
 - [Adapting MLLMs for Nuanced Video Retrieval(ECCV2026)](https://speakerdeck.com/yokokawa_shunsuke/adapting-mllms-for-nuanced-video-retrieval-eccv2026) - yokokawa shunsuke（2026-10）
 - [\[EMNLP26\] RIGEL: Self-Distilled Score Adaptation for Image and Video Captioning Evaluation](https://speakerdeck.com/keio_smilab/emnlp26-rigel-self-distilled-score-adaptation-for-image-and-video-captioning-evaluation) - Semantic Machine Intelligence Lab., Keio Univ.（2026-10）
 - [When Token Pruning is Worse than Random: Understanding Visual Token Information in VLLMs](https://speakerdeck.com/sansantech/260829) - SansanTech（2026-08）

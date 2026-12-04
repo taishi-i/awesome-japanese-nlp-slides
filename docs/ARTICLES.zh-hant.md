@@ -9,7 +9,7 @@
 這是一份精選清單，收錄了日語自然語言處理（NLP）相關、由企業與個人開發者撰寫的網頁與部落格文章。
 採用與[投影片清單](https://github.com/taishi-i/awesome-japanese-nlp-slides/blob/main/docs/README.zh-hant.md)相同的 32 個主題分類。
 
-共收錄 418 篇文章，分為 32 個分類。
+共收錄 453 篇文章，分為 32 個分類。
 
 文章標題保留發表時的原文，因此絕大多數為日語。
 
@@ -20,90 +20,76 @@
 
 這是最近 7 天內加入本清單的文章。自加入之日起，會在此顯示 7 天。
 
-**入門・全貌**
-- [日本語NLPのリソース1,581件を「探して・比べて・試せる」サイトを公開しました](https://zenn.dev/taishii/articles/3ccf1605973a61) - taishi-i（2026-11）
-
-**學會教學演講**
-- [Interspeech 2026でDeNAの音声開発者が見た音声技術の最前線](https://engineering.dena.com/blog/2026/11/interspeech-2026/) - 松永裕太（DeNA）（2026-11）
-
-**日語的基礎分析（形態素分析・句法分析）**
-- [辞書を使わずに青空文庫の文章を文節に区切る機械学習モデル（線形の点予測で F1 0.988）](https://zenn.dev/yyyamazaki/articles/d954f461e34e61) - yyyamazaki（2026-11）
-- [形態素解析器は「ふりがなを振る」より「振られたふりがなを疑う」のに使った方が良かった](https://zenn.dev/faanau/articles/verify-dont-generate-furigana) - faanau（2026-11）
-
 **詞典・假名漢字轉換・日語輸入（IME）**
-- [Mozc にローカル LLM を足して、前の文を読む日本語入力を作った](https://zenn.dev/stemstudio/articles/a36b88fe61c397) - stemstudio（2026-11）
-
-**詞與句的分散式表示**
-- [日本語RAGで似た誤根拠を拾うのはいつか。埋め込みモデルを同じ架空データで比べる](https://qiita.com/YushiYamamoto/items/9b57c7fb633c68a93bfd) - YushiYamamoto（2026-11）
+- [日本語入力システムSumibiの開発 part39: IM 2026での発表スライドを公開します](https://zenn.dev/kiyoka/articles/japanese-input-method-sumibi-39) - kiyoka（2026-12）
 
 **日語 LLM 的開發（預訓練・語料庫建置）**
-- [Sakana Namazu Small](https://sakana.ai/namazu-small/) - Sakana AI（2026-11）
+- [【個人開発・ゼロスクラッチ】蒸留なし・単一A100で515Mの国産日本語LLM作成中](https://qiita.com/ayunabezx/items/1e4366ff70f8ed3f7495) - ayunabezx（2026-12）
+
+**微調・後訓練**
+- [進化戦略 (ES) でLLMを微調整してみた: Qwen3-4Bで試した記録](https://zenn.dev/mutex_inc/articles/es-llm-finetuning) - take（mutex）（2026-12）
+- [小さなLoRAを積み重ねるとFull Fine-Tuningに近づくのか？ 日本語モデルで確かめた](https://zenn.dev/exwzd/articles/20261204_sequential_lora) - 和田（エクサウィザーズ）（2026-12）
+- [SFTとRLによるLLMの思考長の制御](https://www.preferred.jp/ja/blog/tech/llm-reasoning-length-control) - 廣田晃大（Preferred Networks）（2026-12）
+- [LLM RL 学習が崩壊する場合にまず調査すべきこと](https://zenn.dev/noetra_techblog/articles/3a812979343f05) - Hiroki Okuyama（Noetra）（2026-12）
+- [GRPO における複数タスク・複数報酬での アドバンテージの計算方法の影響](https://tech-blog.abeja.asia/entry/llm-grpo-202612) - 藤原（株式会社ABEJA）（2026-12）
 
 **LLM 的推論最佳化・服務部署**
-- [\[plamo-3-translate\]XDNA1 NPUとH100で推論するなら多分これが一番速いと思います](https://qiita.com/nilpe/items/1ab3e0a2d492d23edde6) - nilpe（2026-11）
-- [ローカルLLM入門](https://zenn.dev/port_inc/articles/ff974c7456f4db) - Tesla（ポート株式会社）（2026-11）
-- [L40S 1台で社内RAGは何人まで使えるか](https://zenn.dev/epicai_techblog/articles/29b509117755af) - a_shinohara（2026-11）
-- [前編 LLM推論エンジンを作る](https://zenn.dev/shozotanaka/articles/7e86f85974eebb) - ShozoTanaka（2026-11）
-- [日本語で聞くと AI の電気は何倍？ 論文と同じ Qwen3 と問題で、Mac の GPU の電力を測ってみた](https://zenn.dev/lecto/articles/c9b0474d1dd327) - tamoco（Lecto）（2026-11）
-- [【IEEE DTDA 2026発表】GLM-5.1推論最適化：大規模LLMをGPUサーバー1台で動かす](https://zenn.dev/fixstars/articles/glm51-dtda2026) - changgyu.choi（フィックスターズ）（2026-11）
+- [DGX Spark 1 台でLLMは何人まで同時使用出来るのか？](https://zenn.dev/retrieva_tech/articles/6af64ef219b709) - yt（株式会社レトリバ）（2026-12）
 
 **評測・基準測試**
-- [評価基準と現場の慣習が食い違うとき、注記を足すとLLM判定器はどう変わるか ― 999件と未見の300件で確かめた](https://zenn.dev/quent/articles/0a29761c6d2cb9) - quent（2026-11）
-- [AI Agentを用いたSCP観測日誌ベンチマークの自動作成（と検証）](https://zenn.dev/holy_fox/articles/07d9a0537db3bf) - ほーりーふぉっくす（2026-11）
-- [LLM の長期記憶ベンチマーク LongMemEval を、直訳せずに日本の暮らしに合わせて作り直して LongMemEval-JA を公開しました](https://qiita.com/hisashi-ito/items/e18a4bc402f9cc2de165) - hisashi-ito（2026-11）
-- [JFinBench: 最新の金融資格試験を用いた日本語金融ベンチマークの公開](https://sakana.ai/jfinbench/) - Sakana AI（2026-11）
+- [認識災害を伏せて現場通達を書く「SCP現場通達ベンチマーク」の設計と評価](https://zenn.dev/holy_fox/articles/scp-report-ja-benchmark) - ほーりーふぉっくす（2026-12）
+- [LLMアプリケーション評価のアンチパターン7選](https://zenn.dev/aishift/articles/7246500ac3064f) - 林崎（AI Shift）（2026-12）
+- [電子カルテから自動生成したQAベンチマークから得た教訓](https://qiita.com/bumbuboon/items/7fe585b436bed36c89ff) - bumbuboon（2026-11）
 
 **全文檢索・搜尋基礎架構**
-- [\[AWS\] S3Vectorsは全文検索エンジンとしてOpenSearchの代わりになるのか？](https://qiita.com/kikuziro/items/cd1389f6a1601494895f) - kikuziro（2026-11）
+- [【CakePHP 2 + MySQL】新規インフラゼロで作る FAQ ハイブリッド検索](https://zenn.dev/lancers/articles/faq_hybrid_search) - だす（ランサーズ）（2026-12）
+- [Solr 9の日本語スキーマ設計——先行記事を参考に実験して決めたKuromoji＋2-gram・抜粋・表記ゆれ対策](https://qiita.com/yoohey/items/a94df752e3cca73c6400) - yoohey（2026-11）
+- [S3 Vectorsのハイブリッド検索で標準と日本語のアナライザーを比べてみた](https://qiita.com/ssakita/items/d2921d67a2b1ba54953e) - ssakita（2026-11）
 
 **檢索・RAG**
-- [Cloudflareだけで日本語RAGを作って、22問で測りながら直してみた](https://zenn.dev/kazuki_okura/articles/cloudflare-japanese-hybrid-rag) - kazuki_okura（2026-11）
-- [日本の現行法令23.9万条でRAG・検索学習データセットを作って公開しました](https://zenn.dev/gababa63/articles/a19e7f98de1fec) - gababa63（2026-11）
-- [Corpus2Skillに近づけた「階層ナビゲーション型RAG」と、ベクトルDB版RAGを「どの段階で失敗したか」まで比べてみた](https://zenn.dev/aifnishina/articles/133752ce2d97ad) - nishina（株式会社メンバーズ）（2026-11）
+- [DecisionRAG をやろうとしたら、Decision-Rerank RAG になった話 ── 判断モデルで RAG の検索結果を絞り直す](https://qiita.com/k-kawashima/items/a03691a94c8e222f7e53) - k-kawashima（2026-12）
+- [英語マニュアルの該当ページを10問中9問で出せた：設備保全のRAGと、消せなかった間違い](https://zenn.dev/hakari_labs/articles/maintenance-rag-hallucination-4types) - hakari_labs（2026-11）
+- [「RAGは死んだ」←むしろ増えてね？ 2026年RAG大全](https://qiita.com/kikuziro/items/580da6efb303b01d9ec0) - kikuziro（2026-11）
 
 **LLM 應用開發・維運**
-- [日本語の出力費用は単価表の差より開く。Claude Sonnet 5.5 は Gemini 4 Hydrogen の推計2.4倍](https://zenn.dev/kumukumu/articles/japanese-output-cost-by-tokens) - kumukumu（2026-11）
-- [同じ内容でも言語でトークン数は何倍違う？日本語・中国語・韓国語・タイ語を6つのトークナイザーで比べてみた](https://zenn.dev/aiforall/articles/5069b7c19696bf) - nishina（株式会社メンバーズ）（2026-11）
-- [知識を増やしても迷わせない ── 社内データ分析AIを育てる評価基盤と参照経路の設計](https://tech.timee.co.jp/entry/2026/11/17/131601) - 吉川（タイミー）（2026-11）
+- [日本語の製造業データでText-to-SQLを検証：自動生成だけでは上がらず、定義の認定で上がった](https://zenn.dev/yaahmi/articles/auto-ontology-mfg-jp) - YaahMi（2026-11）
 
 **LLM 的安全性・安全防護**
-- [【Model Armor】信頼度 HIGH と MEDIUM で何が変わる？日本語プロンプトと長文の検査を REST API で検証してみた！](https://qiita.com/bbroki/items/01e2642fb677af2e11ca) - bbroki（2026-11）
-- [金融ガードレールモデルFinGuard-Input-310Mの公開](https://zenn.dev/alfredplpl/articles/2101640c3ee4c2) - 尾崎（株式会社Elith）（2026-11）
-- [日本語プロンプトインジェクション検知モデルを公開した（攻撃発見率0.930、誤検出率0.44%）](https://zenn.dev/jpopendata/articles/2cc6a3888fc645) - Japan Open Data Lab（2026-11）
-- [Amazon Bedrock Guardrails で「この案件の情報」を止められるか、日本語の文 290 個で確かめてみた](https://zenn.dev/aws_japan/articles/d3535c169857d0) - Miku Hoshino（アマゾン ウェブ サービス ジャパン）（2026-11）
+- [watsonx.ai の LLM は、日本語のガードレールポリシーを何行まで守れるか](https://qiita.com/sdt-bizdev/items/af8b987a55c0cf02a7da) - SMS DataTech（2026-12）
 
 **文本探勘・主題模型**
-- [Sarashina3 embedding を利用した Wikipedia 記事のクラスタリング](https://www.sbintuitions.co.jp/blog/entry/2026/11/26/170000) - 林悠大（SB Intuitions）（2026-11）
+- [手がかりゼロの話題発掘には BERTopicを使おう](https://zenn.dev/silo_crow/articles/6098d405f0a940) - 鴉羽の上位者（2026-11）
 
 **資訊抽取・命名實體・標註**
-- [日本語の個人情報を検出・匿名化する Python ライブラリ「privacy-masker」を公開しました](https://zenn.dev/na225/articles/af7720ac083f00) - na225（2026-11）
-- [日本語の個人情報を自動で検出・マスクする小さなモデルを公開した（F1 0.977、誤検出0件）](https://zenn.dev/jpopendata/articles/a945ebb60ae7ab) - Japan Open Data Lab（2026-11）
+- [通話を生成 AI に渡す前に、AmiVoice で口頭の個人情報を文字起こしと録音からマスクする](https://zenn.dev/falya128/articles/60b4361778928c) - ふぁるや（2026-12）
 
 **文件處理・OCR**
-- [\[俺のターン！\]Amazon Textract Insightsで遊戯王カードを分類・抽出してみた](https://qiita.com/kikuziro/items/7a4c618b1ded3350870f) - kikuziro（2026-11）
-- [日本のレシートを自宅PCでOCRする：15構成を実レシート11枚で比べた](https://zenn.dev/chaki/articles/4545be3475fdb4) - chaki（2026-11）
-- [重みを消すだけで日本語OCRは良くなるか: Deletion Tuningを4つのVLMで検証した](https://zenn.dev/craftgear/articles/4c008427e5ebbf) - CaptainEmo（2026-11）
+- [NDLOCR-Lite v2 は何が変わった？ v1 とレシート・手書き領収書で比べた](https://zenn.dev/chaki/articles/dcd4c1450b171c) - chaki（2026-12）
+- [Snowflake の AI 関数で日本語ドキュメントを高精度に読み取る：課題別プラクティス](https://zenn.dev/snowflakejp/articles/e4e69f77f31a75) - 澁井雄介（Snowflake）（2026-12）
 
-**機器翻譯**
-- [小規模翻訳モデルの蒸留手法の比較検討](https://www.preferred.jp/ja/blog/tech/translate-distill) - 品川健太郎（Preferred Networks）（2026-11）
-- [複数参照訳を用いた翻訳評価指標の検討](https://www.preferred.jp/ja/blog/tech/translation-eval) - 大原考道（Preferred Networks）（2026-11）
+**多模態・視覺與語言**
+- [Sarashina3.2v nano thinking: フルスクラッチで開発したNative Multimodal LLM](https://www.sbintuitions.co.jp/blog/entry/2026/12/03/123347) - SB Intuitions（2026-12）
 
 **語音辨識・語音處理**
-- [LT のライブ字幕を、登壇前のスライドで技術用語に強くする（AmiVoice API）](https://zenn.dev/ponyo877/articles/117c1fc0728161) - ponyo877（2026-11）
-- [日本語 ASR を音声対話向けに追加学習して公開：相づちの取りこぼしと雑音での幻聴を減らす](https://engineering.dena.com/blog/2026/11/asr-finetuning-voice-dialogue/) - 吉田（DeNA）（2026-11）
-- [日本語ASR句読点復元モデルを公開した（実ASRベンチF1 0.888、Whisper単体0.606）](https://zenn.dev/jpopendata/articles/3c412512f68be8) - Japan Open Data Lab（2026-11）
-- [whisper.cpp の prompt にゲームの語を渡して、語の聞き取りを 55% → 81% にした話](https://qiita.com/ringo7pie/items/0c0f95d4b36d22e29504) - 長谷川 英一（2026-11）
-- [Sarashina3.2 ASR：日本語トップクラスの認識精度を実現！リアルタイム・専門用語にも強い音声認識モデル](https://www.sbintuitions.co.jp/blog/entry/2026/11/20/131721) - 鷲崎海, 小島淳嗣, 周藤唯（SB Intuitions）（2026-11）
-- [固有名詞だらけの音声メモをAmiVoice APIで文字起こし：単語登録と音量そろえで誤り率を半分にした](https://zenn.dev/classnow/articles/f245f53083a7ae) - classnow（2026-11）
+- [CERでは測れない：音声入力アプリの「整形」まで採点する日本語ベンチマークを作った](https://zenn.dev/keijikumagai/articles/744fd202d5296c) - 熊谷渓司（2026-12）
+- [日本語音声認識のCERを正しく測る：正規化ルールと計測ツールをOSSで公開しました](https://zenn.dev/dolphinai_tech/articles/3f94fe50c28648) - チョウ ショウネイ（DolphinVoice）（2026-12）
+- [会議音声をローカルで話者分離し文字起こしする](https://zenn.dev/algomatic/articles/926bce0dc019d0) - 坂井（Algomatic）（2026-12）
+- [16GBで文字起こしAI 5種を実測。同じWhisper large-v3で誤り1.9%と35.0%、差は動かし方だけ](https://zenn.dev/evofauna/articles/z04-speech-16gb) - evofauna（2026-12）
 
 **對話系統・語音對話**
-- [KikuviのAIインタビュアーをLLMで評価する仕組み](https://zenn.dev/takuoko/articles/b525bf765fe355) - 大越（Kikuvi）（2026-11）
-- [Haru-4B: 低遅延・多言語の全二重連続音声対話基盤モデル](https://blog.higurashi.ai/melte/haru4b-ja/) - higurashi（2026-11）
+- [音声AIの「氏名・電話番号・日時・住所」の聞き取りはどれが難しいのか？](https://zenn.dev/aishift/articles/b7ce3f31962924) - 杉山（AI Shift）（2026-12）
+- [AIキャラ向けイベントセグメント検出モデル shiori-bertを開発した話](https://qiita.com/melon1891/items/e03b0d1d75c168f063e8) - melon1891（2026-12）
 
 **生成・摘要・校對**
-- [日本語ModernBERTをベースモデルとした日本語誤字脱字検出モデルの開発](https://www.sbintuitions.co.jp/blog/entry/2026/11/25/170000) - 平河（SB Intuitions）（2026-11）
+- [FAX・印刷前の誤字脱字チェックを 14 の LLM で比べたら、文脈の誤りまで拾えたのは Gemini 4 Neon だけだった](https://zenn.dev/toridelaw/articles/4f584b0d7577ba) - 貝塚聡（2026-11）
+- [文章校正ツール「Typoless」〜カスタム辞書の苦悩〜](https://qiita.com/kazama-k1/items/cfd59946f68706a01d8f) - kazama-k1（2026-11）
 
-_2026-11-29 更新_
+**可解釋性・分析・語言學觀點**
+- [古典的談話理論から考えるLLMのコンテキスト管理](https://zenn.dev/linkers/articles/269ae9b3b1458d) - 佐藤（リンカーズ）（2026-12）
+- [一意に決まらない中で、特徴を一つだけ操作できるのか？ — SAEとSteeringを数式から考える](https://zenn.dev/nttdata_tech/articles/63fe1801c89c24) - Eri Maita（NTT DATA）（2026-12）
+- [｢AI臭さ｣をLLMに見抜かせるには?LLMの内部状態から高精度で自動検出可能なlintを開発しました!](https://zenn.dev/rozwer/articles/4fd118c3b0f300) - ロズ（2026-11）
+
+_2026-12-05 更新_
 
 ## 目錄
 
@@ -220,6 +206,7 @@ neologdnや独自の正規化処理など、表記ゆれ対策の実装記事。
 
 IMEやかな漢字変換エンジンの自作記録。
 
+- [日本語入力システムSumibiの開発 part39: IM 2026での発表スライドを公開します](https://zenn.dev/kiyoka/articles/japanese-input-method-sumibi-39) - kiyoka（2026-12）
 - [Mozc にローカル LLM を足して、前の文を読む日本語入力を作った](https://zenn.dev/stemstudio/articles/a36b88fe61c397) - stemstudio（2026-11）
 - [日本語入力システムSumibiの開発 part35: ベンチマークを日常の文章に近づけたら、LLMはどう崩れたか](https://zenn.dev/kiyoka/articles/japanese-input-method-sumibi-35) - kiyoka（2026-11）
 - [日本語入力システムSumibiの開発 part33: 大きなLLMほど変換が上手いのは、文章の意味がわかるからか](https://zenn.dev/kiyoka/articles/japanese-input-method-sumibi-33) - kiyoka（2026-10）
@@ -287,6 +274,7 @@ LLMの全体像や最新動向を追った記事・まとめ。
 
 日本語LLMを実際に開発したチームの知見と、事前学習の技術記事まとめ。
 
+- [【個人開発・ゼロスクラッチ】蒸留なし・単一A100で515Mの国産日本語LLM作成中](https://qiita.com/ayunabezx/items/1e4366ff70f8ed3f7495) - ayunabezx（2026-12）
 - [Sakana Namazu Small](https://sakana.ai/namazu-small/) - Sakana AI（2026-11）
 - [金融特化型の小規模言語モデルPLaMo 3.0 Finの開発](https://www.preferred.jp/ja/blog/tech/plamo-3-fin-development) - Ryota Ozaki（Preferred Networks）（2026-11）
 - [国産LLM Sarashina3.2 mini thinking の紹介](https://www.sbintuitions.co.jp/blog/entry/2026/10/29/133000) - 浅野広樹, 泉健太, 金輝燦, 澁谷紘人（SB Intuitions）（2026-10）
@@ -317,6 +305,11 @@ LLMの全体像や最新動向を追った記事・まとめ。
 
 LoRAなどを使ったファインチューニングの入門・実践記事。
 
+- [進化戦略 (ES) でLLMを微調整してみた: Qwen3-4Bで試した記録](https://zenn.dev/mutex_inc/articles/es-llm-finetuning) - take（mutex）（2026-12）
+- [小さなLoRAを積み重ねるとFull Fine-Tuningに近づくのか？ 日本語モデルで確かめた](https://zenn.dev/exwzd/articles/20261204_sequential_lora) - 和田（エクサウィザーズ）（2026-12）
+- [SFTとRLによるLLMの思考長の制御](https://www.preferred.jp/ja/blog/tech/llm-reasoning-length-control) - 廣田晃大（Preferred Networks）（2026-12）
+- [LLM RL 学習が崩壊する場合にまず調査すべきこと](https://zenn.dev/noetra_techblog/articles/3a812979343f05) - Hiroki Okuyama（Noetra）（2026-12）
+- [GRPO における複数タスク・複数報酬での アドバンテージの計算方法の影響](https://tech-blog.abeja.asia/entry/llm-grpo-202612) - 藤原（株式会社ABEJA）（2026-12）
 - [【わくわく駆動開発】今治弁モデル評価結果！](https://qiita.com/ikedachin/items/f515445c0f5db058315e) - ikedachin（2026-11）
 - [Qwen3.8 Flash Nextに混ざる中国語を、出力層の書き換えで消した: 27%→0%、他の重みは1バイトも変えずに](https://zenn.dev/caphtech/articles/qwen38-zh-ban) - rizumita（合同会社CAPH TECH）（2026-11）
 - [0.5Bの日本語System Oneモデルを学習してLambdaで推論する](https://zenn.dev/ken_11/articles/670177d6ab7c49) - ken（2026-11）
@@ -342,6 +335,7 @@ LoRAなどを使ったファインチューニングの入門・実践記事。
 
 vLLMや量子化を使った推論高速化の実践記事。
 
+- [DGX Spark 1 台でLLMは何人まで同時使用出来るのか？](https://zenn.dev/retrieva_tech/articles/6af64ef219b709) - yt（株式会社レトリバ）（2026-12）
 - [\[plamo-3-translate\]XDNA1 NPUとH100で推論するなら多分これが一番速いと思います](https://qiita.com/nilpe/items/1ab3e0a2d492d23edde6) - nilpe（2026-11）
 - [ローカルLLM入門](https://zenn.dev/port_inc/articles/ff974c7456f4db) - Tesla（ポート株式会社）（2026-11）
 - [L40S 1台で社内RAGは何人まで使えるか](https://zenn.dev/epicai_techblog/articles/29b509117755af) - a_shinohara（2026-11）
@@ -367,6 +361,9 @@ vLLMや量子化を使った推論高速化の実践記事。
 
 JGLUEなど日本語LLMの評価手法・ベンチマークの解説記事。
 
+- [認識災害を伏せて現場通達を書く「SCP現場通達ベンチマーク」の設計と評価](https://zenn.dev/holy_fox/articles/scp-report-ja-benchmark) - ほーりーふぉっくす（2026-12）
+- [LLMアプリケーション評価のアンチパターン7選](https://zenn.dev/aishift/articles/7246500ac3064f) - 林崎（AI Shift）（2026-12）
+- [電子カルテから自動生成したQAベンチマークから得た教訓](https://qiita.com/bumbuboon/items/7fe585b436bed36c89ff) - bumbuboon（2026-11）
 - [評価基準と現場の慣習が食い違うとき、注記を足すとLLM判定器はどう変わるか ― 999件と未見の300件で確かめた](https://zenn.dev/quent/articles/0a29761c6d2cb9) - quent（2026-11）
 - [AI Agentを用いたSCP観測日誌ベンチマークの自動作成（と検証）](https://zenn.dev/holy_fox/articles/07d9a0537db3bf) - ほーりーふぉっくす（2026-11）
 - [LLM の長期記憶ベンチマーク LongMemEval を、直訳せずに日本の暮らしに合わせて作り直して LongMemEval-JA を公開しました](https://qiita.com/hisashi-ito/items/e18a4bc402f9cc2de165) - hisashi-ito（2026-11）
@@ -404,6 +401,9 @@ JGLUEなど日本語LLMの評価手法・ベンチマークの解説記事。
 
 Elasticsearchなど検索基盤を日本語向けにチューニングする記事。
 
+- [【CakePHP 2 + MySQL】新規インフラゼロで作る FAQ ハイブリッド検索](https://zenn.dev/lancers/articles/faq_hybrid_search) - だす（ランサーズ）（2026-12）
+- [Solr 9の日本語スキーマ設計——先行記事を参考に実験して決めたKuromoji＋2-gram・抜粋・表記ゆれ対策](https://qiita.com/yoohey/items/a94df752e3cca73c6400) - yoohey（2026-11）
+- [S3 Vectorsのハイブリッド検索で標準と日本語のアナライザーを比べてみた](https://qiita.com/ssakita/items/d2921d67a2b1ba54953e) - ssakita（2026-11）
 - [\[AWS\] S3Vectorsは全文検索エンジンとしてOpenSearchの代わりになるのか？](https://qiita.com/kikuziro/items/cd1389f6a1601494895f) - kikuziro（2026-11）
 - [最近アップデートが続く日本語トークナイザーで、BM25の検索精度を比べてみました](https://qiita.com/xxyc/items/f27f6fb14042f58bdc9a) - xxyc（2026-11）
 - [日本語の Analyzer は何をしているか](https://zenn.dev/kotap/articles/japanese-analyzer-inside) - Kota Mizuno（2026-11）
@@ -425,6 +425,9 @@ Elasticsearchなど検索基盤を日本語向けにチューニングする記�
 
 RAGの仕組みをゼロから実装して学ぶ記事。
 
+- [DecisionRAG をやろうとしたら、Decision-Rerank RAG になった話 ── 判断モデルで RAG の検索結果を絞り直す](https://qiita.com/k-kawashima/items/a03691a94c8e222f7e53) - k-kawashima（2026-12）
+- [英語マニュアルの該当ページを10問中9問で出せた：設備保全のRAGと、消せなかった間違い](https://zenn.dev/hakari_labs/articles/maintenance-rag-hallucination-4types) - hakari_labs（2026-11）
+- [「RAGは死んだ」←むしろ増えてね？ 2026年RAG大全](https://qiita.com/kikuziro/items/580da6efb303b01d9ec0) - kikuziro（2026-11）
 - [Cloudflareだけで日本語RAGを作って、22問で測りながら直してみた](https://zenn.dev/kazuki_okura/articles/cloudflare-japanese-hybrid-rag) - kazuki_okura（2026-11）
 - [日本の現行法令23.9万条でRAG・検索学習データセットを作って公開しました](https://zenn.dev/gababa63/articles/a19e7f98de1fec) - gababa63（2026-11）
 - [Corpus2Skillに近づけた「階層ナビゲーション型RAG」と、ベクトルDB版RAGを「どの段階で失敗したか」まで比べてみた](https://zenn.dev/aifnishina/articles/133752ce2d97ad) - nishina（株式会社メンバーズ）（2026-11）
@@ -461,6 +464,7 @@ RAGの仕組みをゼロから実装して学ぶ記事。
 
 プロンプトの設計・管理など、LLMプロダクト開発の実務記事。
 
+- [日本語の製造業データでText-to-SQLを検証：自動生成だけでは上がらず、定義の認定で上がった](https://zenn.dev/yaahmi/articles/auto-ontology-mfg-jp) - YaahMi（2026-11）
 - [日本語の出力費用は単価表の差より開く。Claude Sonnet 5.5 は Gemini 4 Hydrogen の推計2.4倍](https://zenn.dev/kumukumu/articles/japanese-output-cost-by-tokens) - kumukumu（2026-11）
 - [同じ内容でも言語でトークン数は何倍違う？日本語・中国語・韓国語・タイ語を6つのトークナイザーで比べてみた](https://zenn.dev/aiforall/articles/5069b7c19696bf) - nishina（株式会社メンバーズ）（2026-11）
 - [知識を増やしても迷わせない ── 社内データ分析AIを育てる評価基盤と参照経路の設計](https://tech.timee.co.jp/entry/2026/11/17/131601) - 吉川（タイミー）（2026-11）
@@ -491,6 +495,7 @@ LangGraphやMCPを使ったAIエージェント実装の記事。
 
 プロンプトインジェクションなどLLM特有の脅威と対策の記事。
 
+- [watsonx.ai の LLM は、日本語のガードレールポリシーを何行まで守れるか](https://qiita.com/sdt-bizdev/items/af8b987a55c0cf02a7da) - SMS DataTech（2026-12）
 - [【Model Armor】信頼度 HIGH と MEDIUM で何が変わる？日本語プロンプトと長文の検査を REST API で検証してみた！](https://qiita.com/bbroki/items/01e2642fb677af2e11ca) - bbroki（2026-11）
 - [金融ガードレールモデルFinGuard-Input-310Mの公開](https://zenn.dev/alfredplpl/articles/2101640c3ee4c2) - 尾崎（株式会社Elith）（2026-11）
 - [日本語プロンプトインジェクション検知モデルを公開した（攻撃発見率0.930、誤検出率0.44%）](https://zenn.dev/jpopendata/articles/2cc6a3888fc645) - Japan Open Data Lab（2026-11）
@@ -540,6 +545,7 @@ LangGraphやMCPを使ったAIエージェント実装の記事。
 
 トピックモデルなどテキストマイニング手法の実践記事。
 
+- [手がかりゼロの話題発掘には BERTopicを使おう](https://zenn.dev/silo_crow/articles/6098d405f0a940) - 鴉羽の上位者（2026-11）
 - [Sarashina3 embedding を利用した Wikipedia 記事のクラスタリング](https://www.sbintuitions.co.jp/blog/entry/2026/11/26/170000) - 林悠大（SB Intuitions）（2026-11）
 - [「求める人物像」をLLMで抽出。Embeddingとクラスタリングで件数を数えてみた](https://qiita.com/badorisu0555/items/4626207dad9911dc95d4) - badorisu0555（2026-11）
 - [生成AI以前と以後でエンジニアの文章はどう変わったのか: Qiitaの7万記事を数えてみた話](https://nyosegawa.com/posts/qiita-writing-before-after-ai/) - 逆瀬川ちゃん（2026-09）
@@ -552,6 +558,7 @@ LangGraphやMCPを使ったAIエージェント実装の記事。
 
 固有表現抽出（NER）のデータセットと実装の記事。
 
+- [通話を生成 AI に渡す前に、AmiVoice で口頭の個人情報を文字起こしと録音からマスクする](https://zenn.dev/falya128/articles/60b4361778928c) - ふぁるや（2026-12）
 - [日本語の個人情報を検出・匿名化する Python ライブラリ「privacy-masker」を公開しました](https://zenn.dev/na225/articles/af7720ac083f00) - na225（2026-11）
 - [日本語の個人情報を自動で検出・マスクする小さなモデルを公開した（F1 0.977、誤検出0件）](https://zenn.dev/jpopendata/articles/a945ebb60ae7ab) - Japan Open Data Lab（2026-11）
 - [【AmiVoice】セキュリティ事故が怖いので、AmiVoiceを使って通話録音から個人情報を消してみる](https://zenn.dev/subara3/articles/7ce96225a32a8d) - Subara3（2026-11）
@@ -568,6 +575,8 @@ LangGraphやMCPを使ったAIエージェント実装の記事。
 
 帳票・請求書などをAI-OCRやLLMでデータ化する記事。
 
+- [NDLOCR-Lite v2 は何が変わった？ v1 とレシート・手書き領収書で比べた](https://zenn.dev/chaki/articles/dcd4c1450b171c) - chaki（2026-12）
+- [Snowflake の AI 関数で日本語ドキュメントを高精度に読み取る：課題別プラクティス](https://zenn.dev/snowflakejp/articles/e4e69f77f31a75) - 澁井雄介（Snowflake）（2026-12）
 - [\[俺のターン！\]Amazon Textract Insightsで遊戯王カードを分類・抽出してみた](https://qiita.com/kikuziro/items/7a4c618b1ded3350870f) - kikuziro（2026-11）
 - [日本のレシートを自宅PCでOCRする：15構成を実レシート11枚で比べた](https://zenn.dev/chaki/articles/4545be3475fdb4) - chaki（2026-11）
 - [重みを消すだけで日本語OCRは良くなるか: Deletion Tuningを4つのVLMで検証した](https://zenn.dev/craftgear/articles/4c008427e5ebbf) - CaptainEmo（2026-11）
@@ -616,6 +625,7 @@ LangGraphやMCPを使ったAIエージェント実装の記事。
 
 画像と言語を組み合わせるVLM（視覚言語モデル）の解説記事。
 
+- [Sarashina3.2v nano thinking: フルスクラッチで開発したNative Multimodal LLM](https://www.sbintuitions.co.jp/blog/entry/2026/12/03/123347) - SB Intuitions（2026-12）
 - [SigLIP2に匹敵する画像エンコーダーをフルスクラッチで開発した話](https://zenn.dev/noetra_techblog/articles/0cea39ce67d2c2) - Mikihiro Tanaka（Noetra）（2026-11）
 - [画像生成 AI で日本語の文字はどこまで正しく出るか（Qwen-Image で 16語×4枚を実測）](https://zenn.dev/rayray/articles/1941eb67b58f69) - Ray（2026-10）
 - [画像はどうやってベクトルになるのか — 正解の画像でも類似度が 0.5 に届かない理由](https://zenn.dev/kotap/articles/clip-image-embedding) - Kota Mizuno（2026-10）
@@ -630,6 +640,10 @@ LangGraphやMCPを使ったAIエージェント実装の記事。
 
 Whisperなど音声認識モデルの検証・活用記事。
 
+- [CERでは測れない：音声入力アプリの「整形」まで採点する日本語ベンチマークを作った](https://zenn.dev/keijikumagai/articles/744fd202d5296c) - 熊谷渓司（2026-12）
+- [日本語音声認識のCERを正しく測る：正規化ルールと計測ツールをOSSで公開しました](https://zenn.dev/dolphinai_tech/articles/3f94fe50c28648) - チョウ ショウネイ（DolphinVoice）（2026-12）
+- [会議音声をローカルで話者分離し文字起こしする](https://zenn.dev/algomatic/articles/926bce0dc019d0) - 坂井（Algomatic）（2026-12）
+- [16GBで文字起こしAI 5種を実測。同じWhisper large-v3で誤り1.9%と35.0%、差は動かし方だけ](https://zenn.dev/evofauna/articles/z04-speech-16gb) - evofauna（2026-12）
 - [LT のライブ字幕を、登壇前のスライドで技術用語に強くする（AmiVoice API）](https://zenn.dev/ponyo877/articles/117c1fc0728161) - ponyo877（2026-11）
 - [日本語 ASR を音声対話向けに追加学習して公開：相づちの取りこぼしと雑音での幻聴を減らす](https://engineering.dena.com/blog/2026/11/asr-finetuning-voice-dialogue/) - 吉田（DeNA）（2026-11）
 - [日本語ASR句読点復元モデルを公開した（実ASRベンチF1 0.888、Whisper単体0.606）](https://zenn.dev/jpopendata/articles/3c412512f68be8) - Japan Open Data Lab（2026-11）
@@ -671,6 +685,8 @@ Whisperなど音声認識モデルの検証・活用記事。
 
 音声対話AIの開発・評価に関する実務記事。
 
+- [音声AIの「氏名・電話番号・日時・住所」の聞き取りはどれが難しいのか？](https://zenn.dev/aishift/articles/b7ce3f31962924) - 杉山（AI Shift）（2026-12）
+- [AIキャラ向けイベントセグメント検出モデル shiori-bertを開発した話](https://qiita.com/melon1891/items/e03b0d1d75c168f063e8) - melon1891（2026-12）
 - [KikuviのAIインタビュアーをLLMで評価する仕組み](https://zenn.dev/takuoko/articles/b525bf765fe355) - 大越（Kikuvi）（2026-11）
 - [Haru-4B: 低遅延・多言語の全二重連続音声対話基盤モデル](https://blog.higurashi.ai/melte/haru4b-ja/) - higurashi（2026-11）
 - [ゼロから作ったMamba3言語モデルを日本語で話せる全二重音声対話モデルに拡張するまで](https://zenn.dev/taaroo/articles/47f8d1ac55d4af) - Taro（2026-11）
@@ -686,6 +702,8 @@ Whisperなど音声認識モデルの検証・活用記事。
 
 文章生成・要約・校正を自動化する実装記事。
 
+- [FAX・印刷前の誤字脱字チェックを 14 の LLM で比べたら、文脈の誤りまで拾えたのは Gemini 4 Neon だけだった](https://zenn.dev/toridelaw/articles/4f584b0d7577ba) - 貝塚聡（2026-11）
+- [文章校正ツール「Typoless」〜カスタム辞書の苦悩〜](https://qiita.com/kazama-k1/items/cfd59946f68706a01d8f) - kazama-k1（2026-11）
 - [日本語ModernBERTをベースモデルとした日本語誤字脱字検出モデルの開発](https://www.sbintuitions.co.jp/blog/entry/2026/11/25/170000) - 平河（SB Intuitions）（2026-11）
 - [国産モデル sarashina3-mini は日本語の推敲で何を変えるのか？](https://zenn.dev/algoartis/articles/03ca12150ccbee) - 大賀愛一郎（ALGO ARTIS）（2026-10）
 - [【最新v1.1.0公開】AI-Slopな日本語を構造レベルで読みやすくするSkill『yomiyasu（よみやす）』を作りました](https://zenn.dev/algoartis/articles/0b1c731881b25c) - 大賀愛一郎（ALGO ARTIS）（2026-10）
@@ -700,6 +718,9 @@ Whisperなど音声認識モデルの検証・活用記事。
 
 LLMの内部表現を解析・解釈する記事。
 
+- [古典的談話理論から考えるLLMのコンテキスト管理](https://zenn.dev/linkers/articles/269ae9b3b1458d) - 佐藤（リンカーズ）（2026-12）
+- [一意に決まらない中で、特徴を一つだけ操作できるのか？ — SAEとSteeringを数式から考える](https://zenn.dev/nttdata_tech/articles/63fe1801c89c24) - Eri Maita（NTT DATA）（2026-12）
+- [｢AI臭さ｣をLLMに見抜かせるには?LLMの内部状態から高精度で自動検出可能なlintを開発しました!](https://zenn.dev/rozwer/articles/4fd118c3b0f300) - ロズ（2026-11）
 - [AIの「思考過程」は本当の判断理由を語っているか：CoT忠実性の研究](https://zenn.dev/tsurubee/articles/cot-faithfulness-intro) - tsurubee（2026-11）
 - [Sarashina3は「ら抜き言葉」と「なるはや」「役不足」にどう反応するか ― 文化庁『国語に関する世論調査』での検証](https://zenn.dev/yukikubo/articles/ee4f8a58c5ec34) - kubo（2026-10）
 - [最近のLLMは黙って考えられるようになっている](https://joisino.hatenablog.com/entry/filler) - joisino（2026-10）
