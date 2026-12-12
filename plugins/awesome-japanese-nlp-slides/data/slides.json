@@ -5728,6 +5728,14 @@
   "src": "speakerdeck"
  },
  {
+  "t": "人手確認なしの擬似ラベルで会議音声の ASR を改善する",
+  "u": "https://speakerdeck.com/nishikainc/hitode-kakunin-nashi-no-giji-raberu-de-kaigi-onsei-no-asr-o-kaizen-suru",
+  "a": "Nishika-Inc",
+  "d": "2026-12-10",
+  "s": "音声認識・音声処理",
+  "src": "speakerdeck"
+ },
+ {
   "t": "シングルチャネルマルチトーカー音声認識の進展",
   "u": "https://speakerdeck.com/ryomasumura/singurutiyanerumarutitokayin-sheng-ren-shi-nojin-zhan",
   "a": "Ryo Masumura",
@@ -6240,6 +6248,14 @@
   "src": "slideshare"
  },
  {
+  "t": "英語教育支援に向けた 大規模言語モデルの評価と最適化@ AAMT/Japio特許翻訳研究会 2026",
+  "u": "https://speakerdeck.com/xuanxin_wu/aamt-japio2026-wu",
+  "a": "Xuanxin",
+  "d": "2026-12-10",
+  "s": "生成・要約・校正",
+  "src": "speakerdeck"
+ },
+ {
   "t": "LLMごとの文章力を測ってみた話",
   "u": "https://speakerdeck.com/yoshimura_datam/05-llm-goto-no-bunshouryoku-o-haka-te-mita-hanashi",
   "a": "よしむら＠データマネジメント担当",
@@ -6470,6 +6486,14 @@
   "d": "2012-03-31",
   "s": "生成・要約・校正",
   "src": "speakerdeck"
+ },
+ {
+  "t": "【DL輪読会】大規模言語モデルは他者の心を内部でどう表現しているか 感情・信念・動機の推論に関する機構的解釈可能性",
+  "u": "https://www.docswell.com/s/DeepLearning2023/ZN7Y7G-2026-12-03-113746",
+  "a": "Deep Learning JP",
+  "d": "2026-12-03",
+  "s": "解釈性・分析・言語学的視点",
+  "src": "docswell"
  },
  {
   "t": "「表象」を再定義するー潜在表現解析の落とし穴",

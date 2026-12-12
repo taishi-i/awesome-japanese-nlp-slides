@@ -11,7 +11,7 @@
 这是一份精选列表，收录了日语自然语言处理（NLP）相关的演示幻灯片。
 按主题整理了学会的教程演讲、大学课程、OSS 开发者的技术讲解，以及企业的实践案例。
 
-共收录 893 份资料，分为 32 个分类。
+共收录 896 份资料，分为 32 个分类。
 
 幻灯片标题保留发表时的原文，因此绝大多数为日语。
 
@@ -57,7 +57,7 @@
 
 ## 🔍 从 Claude Code 搜索
 
-我们提供了插件，让你可以从 Claude Code 搜索本列表收录的 893 份资料。
+我们提供了插件，让你可以从 Claude Code 搜索本列表收录的 896 份资料。
 
 ```
 /plugin marketplace add taishi-i/awesome-japanese-nlp-slides
@@ -79,31 +79,23 @@
 
 📝 这个搜索技能背后的故事，写在 [日本語NLPの発表スライド560件を整理し、Claude Codeから検索するスキル](https://zenn.dev/taishii/articles/523e4ffc13387d)（日文）。
 
-🌐 企业与个人开发者发布的博客文章，另外整理于[这份文章列表](https://github.com/taishi-i/awesome-japanese-nlp-slides/blob/main/docs/ARTICLES.zh-hans.md)（453 篇）。
+🌐 企业与个人开发者发布的博客文章，另外整理于[这份文章列表](https://github.com/taishi-i/awesome-japanese-nlp-slides/blob/main/docs/ARTICLES.zh-hans.md)（493 篇）。
 
 <details>
 <summary>🎉 最近新增的幻灯片 （点击展开）</summary>
 
 这是最近 7 天内加入本列表的幻灯片。自加入之日起，会在此显示 7 天。
 
-**微调・后训练**
-- [【人工知能・深層学習】論文紹介：CODI: Compressing Chain-of-Thought into Continuous Space via Self-Distillation](https://www.docswell.com/s/8328889256/5X28GX-2026-12-04-205201) - Taki lab.（2026-12）
-- [【人工知能・深層学習】論文紹介：When the Strongest Teacher Is Not the Best Teacher: Student-Centric Answer Selection](https://www.docswell.com/s/8328889256/5PR6Y1-2026-12-04-204930) - Taki lab.（2026-12）
+**语音识别・语音处理**
+- [人手確認なしの擬似ラベルで会議音声の ASR を改善する](https://speakerdeck.com/nishikainc/hitode-kakunin-nashi-no-giji-raberu-de-kaigi-onsei-no-asr-o-kaizen-suru) - Nishika-Inc（2026-12）
 
-**LLM 的推理优化・服务部署**
-- [KV Cache Deep Dive](https://speakerdeck.com/nttcom/kv-cache-deep-dive) - NTT docomo Business（2026-12）
+**生成・摘要・校对**
+- [英語教育支援に向けた 大規模言語モデルの評価と最適化@ AAMT/Japio特許翻訳研究会 2026](https://speakerdeck.com/xuanxin_wu/aamt-japio2026-wu) - Xuanxin（2026-12）
 
-**检索・RAG**
-- [【人工知能・深層学習】論文紹介：Finetune-RAG: Fine-Tuning Language Models to Resist Hallucination in Retrieval-Augmented Generation](https://www.docswell.com/s/8328889256/ZL3M9P-2026-12-04-203657) - Taki lab.（2026-12）
-- [\[IR Reading 2026秋 論文紹介\] Are LLM-Based Retrievers Worth Their Cost? An Empirical Study of Efficiency, Robustness, and Reasoning Overhead (SIGIR 2026) /IR-Reading-2026-Fall](https://speakerdeck.com/koheishinden/ir-reading-2026-fall) - Kohei Shinden（2026-11）
+**可解释性・分析・语言学观点**
+- [【DL輪読会】大規模言語モデルは他者の心を内部でどう表現しているか 感情・信念・動機の推論に関する機構的解釈可能性](https://www.docswell.com/s/DeepLearning2023/ZN7Y7G-2026-12-03-113746) - Deep Learning JP（2026-12）
 
-**LLM 的安全性・安全防护**
-- [ログに書かれた一文でAIトリアージは騙せるか ― 攻撃者が書けるログとCSIRTの判断](https://speakerdeck.com/yama3133/nca-2026-editable) - Yuuki Yamashita（2026-12）
-
-**多模态・视觉与语言**
-- [【202611】VLMには画像エンコーダが実は不要だった件について](https://speakerdeck.com/mickey_0226/202612-satou-ken-rinkou) - 小島瑞貴（2026-11）
-
-_2026-12-05 更新_
+_2026-12-12 更新_
 
 </details>
 
@@ -962,6 +954,7 @@ BERT 之后的预训练模型，以及 Transformer 的讲解资料。
 
 把语音转换为文本的语音识别，以及作为其基础的语音处理与语音基础模型。
 
+- [人手確認なしの擬似ラベルで会議音声の ASR を改善する](https://speakerdeck.com/nishikainc/hitode-kakunin-nashi-no-giji-raberu-de-kaigi-onsei-no-asr-o-kaizen-suru) - Nishika-Inc（2026-12）
 - [会議AIエージェントに話者認識AIを乗せる難しさと重要性](https://speakerdeck.com/nishikainc/hui-yi-aiezientonihua-zhe-ren-shi-aiwocheng-serunan-sisatozhong-yao-xing) - Nishika-Inc（2026-08）
 - [ASRは精度だけでは足りない − 専門用語の誤認識にどう向き合うか](https://speakerdeck.com/nishikainc/asrhajing-du-dakedehazu-rinai-zhuan-men-yong-yu-nowu-ren-shi-nidouxiang-kihe-uka) - Nishika-Inc（2026-08）
 - [文字起こし基盤の信頼性](https://speakerdeck.com/abnoumaru/wen-zi-qi-kosiji-pan-noxin-lai-xing) - abnoumaru（2026-07）
@@ -1036,6 +1029,7 @@ BERT 之后的预训练模型，以及 Transformer 的讲解资料。
 
 文本生成及其应用任务。
 
+- [英語教育支援に向けた 大規模言語モデルの評価と最適化@ AAMT/Japio特許翻訳研究会 2026](https://speakerdeck.com/xuanxin_wu/aamt-japio2026-wu) - Xuanxin（2026-12）
 - [LLMごとの文章力を測ってみた話](https://speakerdeck.com/yoshimura_datam/05-llm-goto-no-bunshouryoku-o-haka-te-mita-hanashi) - よしむら＠データマネジメント担当（2026-11）
 - [20260427 Ehime DS Seminar: MBR-CBDT Decoding](https://speakerdeck.com/de9uch1/20260427-ehimedscseminar-mbr-cbdt-decoding) - Hiroyuki Deguchi（2026-09）
 - [AIくさい文章から脱出する技術 ― 6モデル180サンプルで測った「バレる文章」の正体](https://www.docswell.com/s/kenimo49/57NLX7-ai-text-slop-escape) - 井本 賢（2026-08）
@@ -1070,6 +1064,7 @@ BERT 之后的预训练模型，以及 Transformer 的讲解资料。
 
 窥看模型的内部，并从语言的角度加以评估。
 
+- [【DL輪読会】大規模言語モデルは他者の心を内部でどう表現しているか 感情・信念・動機の推論に関する機構的解釈可能性](https://www.docswell.com/s/DeepLearning2023/ZN7Y7G-2026-12-03-113746) - Deep Learning JP（2026-12）
 - [「表象」を再定義するー潜在表現解析の落とし穴](https://speakerdeck.com/ykamit/hyoushou-o-saiteigi-suru-senzai-hyougen-kaiseki-no-otoshiana) - Yuki Kamitani（2026-09）
 - [Sparse Autoencoder 〜 大規模言語モデルの内部表現を読む 〜 Sparse Autoencoder: Understanding LLM's Latent Representations](https://speakerdeck.com/neurogica/sparse-autoencoder-daikibo-gengo-moderu-no-naibu-hyougen-o-yomu-sparse-autoencoder-understanding-llm-s-latent-representations) - Neurogica（2026-09）
 - [最先端NLP 2026 論文紹介: Wait, Wait, Wait... Why Do Reasoning Models Loop? / SNLP Paper Review: Wait, Wait, Wait... Why Do Reasoning Models Loop?](https://speakerdeck.com/tkng/snlp-paper-review-wait-wait-wait-dot-dot-dot-why-do-reasoning-models-loop) - tkng（2026-08）

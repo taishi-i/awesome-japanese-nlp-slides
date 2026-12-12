@@ -15,7 +15,7 @@ layout: default
 日本語の自然言語処理（NLP）に関する発表スライドを集めた厳選リストです。
 学会チュートリアル、大学講義、OSS 開発者による技術解説、企業の実践事例などをトピック別に整理しています。
 
-893 件の資料を 32 カテゴリに分類しています。
+896 件の資料を 32 カテゴリに分類しています。
 
 > [!NOTE]
 > このリストは日々更新中です。新しいスライドを随時追加しています。
@@ -59,7 +59,7 @@ layout: default
 
 ## 🔍 Claude Code から検索する
 
-このリストの資料 893 件を Claude Code から検索できるプラグインを用意しています。
+このリストの資料 896 件を Claude Code から検索できるプラグインを用意しています。
 
 ```
 /plugin marketplace add taishi-i/awesome-japanese-nlp-slides
@@ -81,31 +81,23 @@ layout: default
 
 📝 [日本語NLPの発表スライド560件を整理し、Claude Codeから検索するスキル](https://zenn.dev/taishii/articles/523e4ffc13387d) で、この検索スキルを作った経緯を解説しています。
 
-🌐 企業や個人開発者が公開しているブログ記事・技術記事は[こちらの記事一覧](https://github.com/taishi-i/awesome-japanese-nlp-slides/blob/main/docs/ARTICLES.ja.md)に別途まとめています（453 件）。
+🌐 企業や個人開発者が公開しているブログ記事・技術記事は[こちらの記事一覧](https://github.com/taishi-i/awesome-japanese-nlp-slides/blob/main/docs/ARTICLES.ja.md)に別途まとめています（493 件）。
 
 <details>
 <summary>🎉 最近追加されたスライド （クリックで開く）</summary>
 
 このリストに直近7日以内に追加されたスライドです。追加された日から7日間、ここに表示されます。
 
-**ファインチューニング・事後学習**
-- [【人工知能・深層学習】論文紹介：CODI: Compressing Chain-of-Thought into Continuous Space via Self-Distillation](https://www.docswell.com/s/8328889256/5X28GX-2026-12-04-205201) - Taki lab.（2026-12）
-- [【人工知能・深層学習】論文紹介：When the Strongest Teacher Is Not the Best Teacher: Student-Centric Answer Selection](https://www.docswell.com/s/8328889256/5PR6Y1-2026-12-04-204930) - Taki lab.（2026-12）
+**音声認識・音声処理**
+- [人手確認なしの擬似ラベルで会議音声の ASR を改善する](https://speakerdeck.com/nishikainc/hitode-kakunin-nashi-no-giji-raberu-de-kaigi-onsei-no-asr-o-kaizen-suru) - Nishika-Inc（2026-12）
 
-**LLM の推論最適化・サービング**
-- [KV Cache Deep Dive](https://speakerdeck.com/nttcom/kv-cache-deep-dive) - NTT docomo Business（2026-12）
+**生成・要約・校正**
+- [英語教育支援に向けた 大規模言語モデルの評価と最適化@ AAMT/Japio特許翻訳研究会 2026](https://speakerdeck.com/xuanxin_wu/aamt-japio2026-wu) - Xuanxin（2026-12）
 
-**検索・RAG**
-- [【人工知能・深層学習】論文紹介：Finetune-RAG: Fine-Tuning Language Models to Resist Hallucination in Retrieval-Augmented Generation](https://www.docswell.com/s/8328889256/ZL3M9P-2026-12-04-203657) - Taki lab.（2026-12）
-- [\[IR Reading 2026秋 論文紹介\] Are LLM-Based Retrievers Worth Their Cost? An Empirical Study of Efficiency, Robustness, and Reasoning Overhead (SIGIR 2026) /IR-Reading-2026-Fall](https://speakerdeck.com/koheishinden/ir-reading-2026-fall) - Kohei Shinden（2026-11）
+**解釈性・分析・言語学的視点**
+- [【DL輪読会】大規模言語モデルは他者の心を内部でどう表現しているか 感情・信念・動機の推論に関する機構的解釈可能性](https://www.docswell.com/s/DeepLearning2023/ZN7Y7G-2026-12-03-113746) - Deep Learning JP（2026-12）
 
-**LLM の安全性・セキュリティ**
-- [ログに書かれた一文でAIトリアージは騙せるか ― 攻撃者が書けるログとCSIRTの判断](https://speakerdeck.com/yama3133/nca-2026-editable) - Yuuki Yamashita（2026-12）
-
-**マルチモーダル・Vision-and-Language**
-- [【202611】VLMには画像エンコーダが実は不要だった件について](https://speakerdeck.com/mickey_0226/202612-satou-ken-rinkou) - 小島瑞貴（2026-11）
-
-_2026-12-05 時点_
+_2026-12-12 時点_
 
 </details>
 
@@ -964,6 +956,7 @@ LLM に道具を使わせるエージェントの設計・評価・運用と、M
 
 音声をテキストに変換する音声認識と、その土台となる音声処理・音声基盤モデル。
 
+- [人手確認なしの擬似ラベルで会議音声の ASR を改善する](https://speakerdeck.com/nishikainc/hitode-kakunin-nashi-no-giji-raberu-de-kaigi-onsei-no-asr-o-kaizen-suru) - Nishika-Inc（2026-12）
 - [会議AIエージェントに話者認識AIを乗せる難しさと重要性](https://speakerdeck.com/nishikainc/hui-yi-aiezientonihua-zhe-ren-shi-aiwocheng-serunan-sisatozhong-yao-xing) - Nishika-Inc（2026-08）
 - [ASRは精度だけでは足りない − 専門用語の誤認識にどう向き合うか](https://speakerdeck.com/nishikainc/asrhajing-du-dakedehazu-rinai-zhuan-men-yong-yu-nowu-ren-shi-nidouxiang-kihe-uka) - Nishika-Inc（2026-08）
 - [文字起こし基盤の信頼性](https://speakerdeck.com/abnoumaru/wen-zi-qi-kosiji-pan-noxin-lai-xing) - abnoumaru（2026-07）
@@ -1038,6 +1031,7 @@ LLM に道具を使わせるエージェントの設計・評価・運用と、M
 
 テキスト生成とその応用タスク。
 
+- [英語教育支援に向けた 大規模言語モデルの評価と最適化@ AAMT/Japio特許翻訳研究会 2026](https://speakerdeck.com/xuanxin_wu/aamt-japio2026-wu) - Xuanxin（2026-12）
 - [LLMごとの文章力を測ってみた話](https://speakerdeck.com/yoshimura_datam/05-llm-goto-no-bunshouryoku-o-haka-te-mita-hanashi) - よしむら＠データマネジメント担当（2026-11）
 - [20260427 Ehime DS Seminar: MBR-CBDT Decoding](https://speakerdeck.com/de9uch1/20260427-ehimedscseminar-mbr-cbdt-decoding) - Hiroyuki Deguchi（2026-09）
 - [AIくさい文章から脱出する技術 ― 6モデル180サンプルで測った「バレる文章」の正体](https://www.docswell.com/s/kenimo49/57NLX7-ai-text-slop-escape) - 井本 賢（2026-08）
@@ -1072,6 +1066,7 @@ LLM に道具を使わせるエージェントの設計・評価・運用と、M
 
 モデルの中身を覗き、言語の観点から評価する。
 
+- [【DL輪読会】大規模言語モデルは他者の心を内部でどう表現しているか 感情・信念・動機の推論に関する機構的解釈可能性](https://www.docswell.com/s/DeepLearning2023/ZN7Y7G-2026-12-03-113746) - Deep Learning JP（2026-12）
 - [「表象」を再定義するー潜在表現解析の落とし穴](https://speakerdeck.com/ykamit/hyoushou-o-saiteigi-suru-senzai-hyougen-kaiseki-no-otoshiana) - Yuki Kamitani（2026-09）
 - [Sparse Autoencoder 〜 大規模言語モデルの内部表現を読む 〜 Sparse Autoencoder: Understanding LLM's Latent Representations](https://speakerdeck.com/neurogica/sparse-autoencoder-daikibo-gengo-moderu-no-naibu-hyougen-o-yomu-sparse-autoencoder-understanding-llm-s-latent-representations) - Neurogica（2026-09）
 - [最先端NLP 2026 論文紹介: Wait, Wait, Wait... Why Do Reasoning Models Loop? / SNLP Paper Review: Wait, Wait, Wait... Why Do Reasoning Models Loop?](https://speakerdeck.com/tkng/snlp-paper-review-wait-wait-wait-dot-dot-dot-why-do-reasoning-models-loop) - tkng（2026-08）
