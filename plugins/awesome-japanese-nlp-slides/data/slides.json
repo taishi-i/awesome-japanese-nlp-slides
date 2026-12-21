@@ -2224,6 +2224,14 @@
   "src": "speakerdeck"
  },
  {
+  "t": "LLMジャッジを確かめる人のラベルは20件で足りるのか ― 選び方でkappaが0.04にも0.79にもなった話",
+  "u": "https://speakerdeck.com/taka_aki/bounen-lt-raberu-20-ken-to-kappa-shiageban",
+  "a": "Takaaki Yayoi",
+  "d": "2026-12-20",
+  "s": "評価・ベンチマーク",
+  "src": "speakerdeck"
+ },
+ {
   "t": "ハルシネーション率って考えた事ありますか？",
   "u": "https://speakerdeck.com/suguru0719/ritsu-toudan-shiryou",
   "a": "Suguru Ohishi",
@@ -5732,6 +5740,14 @@
   "u": "https://speakerdeck.com/nishikainc/hitode-kakunin-nashi-no-giji-raberu-de-kaigi-onsei-no-asr-o-kaizen-suru",
   "a": "Nishika-Inc",
   "d": "2026-12-10",
+  "s": "音声認識・音声処理",
+  "src": "speakerdeck"
+ },
+ {
+  "t": "国際会議 Interspeech 2026 参加報告 / Interspeech 2026 Report",
+  "u": "https://speakerdeck.com/muramasa2/kokusai-kaigi-interspeech2026-sanka-houkoku",
+  "a": "Masato Murata",
+  "d": "2026-12-02",
   "s": "音声認識・音声処理",
   "src": "speakerdeck"
  },

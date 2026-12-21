@@ -2122,6 +2122,14 @@
   "blurb": "日本語 LLM・NLP システムをどう測るか。",
   "entries": [
    {
+    "title": "LLMジャッジを確かめる人のラベルは20件で足りるのか ― 選び方でkappaが0.04にも0.79にもなった話",
+    "url": "https://speakerdeck.com/taka_aki/bounen-lt-raberu-20-ken-to-kappa-shiageban",
+    "author": "Takaaki Yayoi",
+    "date": "2026-12-20",
+    "source": "speakerdeck",
+    "added": "2026-12-22"
+   },
+   {
     "title": "ハルシネーション率って考えた事ありますか？",
     "url": "https://speakerdeck.com/suguru0719/ritsu-toudan-shiryou",
     "author": "Suguru Ohishi",
@@ -5447,6 +5455,14 @@
     "date": "2026-12-10",
     "source": "speakerdeck",
     "added": "2026-12-12"
+   },
+   {
+    "title": "国際会議 Interspeech 2026 参加報告 / Interspeech 2026 Report",
+    "url": "https://speakerdeck.com/muramasa2/kokusai-kaigi-interspeech2026-sanka-houkoku",
+    "author": "Masato Murata",
+    "date": "2026-12-02",
+    "source": "speakerdeck",
+    "added": "2026-12-22"
    },
    {
     "title": "シングルチャネルマルチトーカー音声認識の進展",

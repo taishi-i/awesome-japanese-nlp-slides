@@ -11,7 +11,7 @@
 日本語の自然言語処理（NLP）に関する発表スライドを集めた厳選リストです。
 学会チュートリアル、大学講義、OSS 開発者による技術解説、企業の実践事例などをトピック別に整理しています。
 
-896 件の資料を 32 カテゴリに分類しています。
+898 件の資料を 32 カテゴリに分類しています。
 
 > [!NOTE]
 > このリストは日々更新中です。新しいスライドを随時追加しています。
@@ -55,7 +55,7 @@
 
 ## 🔍 Claude Code から検索する
 
-このリストの資料 896 件を Claude Code から検索できるプラグインを用意しています。
+このリストの資料 898 件を Claude Code から検索できるプラグインを用意しています。
 
 ```
 /plugin marketplace add taishi-i/awesome-japanese-nlp-slides
@@ -77,23 +77,20 @@
 
 📝 [日本語NLPの発表スライド560件を整理し、Claude Codeから検索するスキル](https://zenn.dev/taishii/articles/523e4ffc13387d) で、この検索スキルを作った経緯を解説しています。
 
-🌐 企業や個人開発者が公開しているブログ記事・技術記事は[こちらの記事一覧](https://github.com/taishi-i/awesome-japanese-nlp-slides/blob/main/docs/ARTICLES.ja.md)に別途まとめています（493 件）。
+🌐 企業や個人開発者が公開しているブログ記事・技術記事は[こちらの記事一覧](https://github.com/taishi-i/awesome-japanese-nlp-slides/blob/main/docs/ARTICLES.ja.md)に別途まとめています（539 件）。
 
 <details>
 <summary>🎉 最近追加されたスライド （クリックで開く）</summary>
 
 このリストに直近7日以内に追加されたスライドです。追加された日から7日間、ここに表示されます。
 
+**評価・ベンチマーク**
+- [LLMジャッジを確かめる人のラベルは20件で足りるのか ― 選び方でkappaが0.04にも0.79にもなった話](https://speakerdeck.com/taka_aki/bounen-lt-raberu-20-ken-to-kappa-shiageban) - Takaaki Yayoi（2026-12）
+
 **音声認識・音声処理**
-- [人手確認なしの擬似ラベルで会議音声の ASR を改善する](https://speakerdeck.com/nishikainc/hitode-kakunin-nashi-no-giji-raberu-de-kaigi-onsei-no-asr-o-kaizen-suru) - Nishika-Inc（2026-12）
+- [国際会議 Interspeech 2026 参加報告 / Interspeech 2026 Report](https://speakerdeck.com/muramasa2/kokusai-kaigi-interspeech2026-sanka-houkoku) - Masato Murata（2026-12）
 
-**生成・要約・校正**
-- [英語教育支援に向けた 大規模言語モデルの評価と最適化@ AAMT/Japio特許翻訳研究会 2026](https://speakerdeck.com/xuanxin_wu/aamt-japio2026-wu) - Xuanxin（2026-12）
-
-**解釈性・分析・言語学的視点**
-- [【DL輪読会】大規模言語モデルは他者の心を内部でどう表現しているか 感情・信念・動機の推論に関する機構的解釈可能性](https://www.docswell.com/s/DeepLearning2023/ZN7Y7G-2026-12-03-113746) - Deep Learning JP（2026-12）
-
-_2026-12-12 時点_
+_2026-12-22 時点_
 
 </details>
 
@@ -444,6 +441,7 @@ LLM 全体を俯瞰する解説・招待講演。
 
 日本語 LLM・NLP システムをどう測るか。
 
+- [LLMジャッジを確かめる人のラベルは20件で足りるのか ― 選び方でkappaが0.04にも0.79にもなった話](https://speakerdeck.com/taka_aki/bounen-lt-raberu-20-ken-to-kappa-shiageban) - Takaaki Yayoi（2026-12）
 - [ハルシネーション率って考えた事ありますか？](https://speakerdeck.com/suguru0719/ritsu-toudan-shiryou) - Suguru Ohishi（2026-11）
 - [LLM-as-a-Judgeは本当に信頼できるのか――評価器を評価する話](https://speakerdeck.com/taka_aki/llm-as-a-judge-ha-hontouni-shinrai-dekiru-no-ka-hyoukaki-o-hyouka-suru-hanashi) - Takaaki Yayoi（2026-10）
 - [そのベンチマーク、 誰の物差しですか？ / Whose Ruler Are You Measuring With](https://speakerdeck.com/zhizhiarv/whose-ruler-are-you-measuring-with) - Xinzhi Sherry Zhu（2026-10）
@@ -953,6 +951,7 @@ LLM に道具を使わせるエージェントの設計・評価・運用と、M
 音声をテキストに変換する音声認識と、その土台となる音声処理・音声基盤モデル。
 
 - [人手確認なしの擬似ラベルで会議音声の ASR を改善する](https://speakerdeck.com/nishikainc/hitode-kakunin-nashi-no-giji-raberu-de-kaigi-onsei-no-asr-o-kaizen-suru) - Nishika-Inc（2026-12）
+- [国際会議 Interspeech 2026 参加報告 / Interspeech 2026 Report](https://speakerdeck.com/muramasa2/kokusai-kaigi-interspeech2026-sanka-houkoku) - Masato Murata（2026-12）
 - [会議AIエージェントに話者認識AIを乗せる難しさと重要性](https://speakerdeck.com/nishikainc/hui-yi-aiezientonihua-zhe-ren-shi-aiwocheng-serunan-sisatozhong-yao-xing) - Nishika-Inc（2026-08）
 - [ASRは精度だけでは足りない − 専門用語の誤認識にどう向き合うか](https://speakerdeck.com/nishikainc/asrhajing-du-dakedehazu-rinai-zhuan-men-yong-yu-nowu-ren-shi-nidouxiang-kihe-uka) - Nishika-Inc（2026-08）
 - [文字起こし基盤の信頼性](https://speakerdeck.com/abnoumaru/wen-zi-qi-kosiji-pan-noxin-lai-xing) - abnoumaru（2026-07）
