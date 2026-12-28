@@ -126,6 +126,13 @@
   "s": "大学講義・体系的な講義資料"
  },
  {
+  "t": "「はな」は花か鼻か：Apple のトークナイザーと JMdict で日本語の単語を引く",
+  "u": "https://zenn.dev/tudoran/articles/e06d16e20c7bca",
+  "a": "Igor Tudoran",
+  "d": "2026-12-24",
+  "s": "日本語の基礎解析（形態素解析・構文解析）"
+ },
+ {
   "t": "Lindera による日本語係り受け解析と、全文検索・テキストマイニングへの応用",
   "u": "https://zenn.dev/mosuka/articles/4a8164d318c70c",
   "a": "mosuka",
@@ -350,6 +357,27 @@
   "s": "日本語テキストの正規化・表記ゆれ"
  },
  {
+  "t": "自作 IME の変換ミスを追ったら評価リークが見つかった話 — 自作 LM を手放して本家 KenLM trie に乗り換えるまで",
+  "u": "https://zenn.dev/kuwafu1618/articles/9a10dd62709d9a",
+  "a": "kuwafu",
+  "d": "2026-12-28",
+  "s": "辞書・かな漢字変換・日本語入力"
+ },
+ {
+  "t": "「最中」はもなか？さいちゅう？ 漢字の読み分けはLLMより Open JTalk + tsqyomi が正確だった",
+  "u": "https://zenn.dev/yellowback/articles/kanji-reading-openjtalk-tsqyomi",
+  "a": "ono（YellowBack）",
+  "d": "2026-12-27",
+  "s": "辞書・かな漢字変換・日本語入力"
+ },
+ {
+  "t": "Googleのmecari入門 ― 読みとピッチアクセントを推定する",
+  "u": "https://zenn.dev/tuna_takenoko/articles/google-mecari-reading",
+  "a": "ツナ",
+  "d": "2026-12-23",
+  "s": "辞書・かな漢字変換・日本語入力"
+ },
+ {
   "t": "AI日本語IME選定記録（2026年12月時点）― Androidはスミレ、FedoraはMeltypeに落ち着いた",
   "u": "https://zenn.dev/truesunrise/articles/ai-japanese-ime-selection-202612",
   "a": "ヘリオ（truesunrise）",
@@ -502,6 +530,13 @@
   "a": "Kyome",
   "d": "2018-10-07",
   "s": "辞書・かな漢字変換・日本語入力"
+ },
+ {
+  "t": "Sarashina3.2v embedding: 日本語に強い国産マルチモーダル埋め込みモデル",
+  "u": "https://www.sbintuitions.co.jp/blog/entry/2026/12/24/130212",
+  "a": "小川隼斗（SB Intuitions）",
+  "d": "2026-12-24",
+  "s": "単語・文の分散表現"
  },
  {
   "t": "「部長が課長に報告した」と「課長が部長に報告した」は似ている？ Sarashina3 embedding で確かめてみた",
@@ -756,6 +791,13 @@
   "s": "大規模言語モデル（概論・動向）"
  },
  {
+  "t": "RTX4090で日本語LLMはフルスクラッチできるのか",
+  "u": "https://zenn.dev/kiakiraki/articles/4f2592ebe1c6bc",
+  "a": "あきらき",
+  "d": "2026-12-27",
+  "s": "日本語LLMの開発（事前学習・コーパス構築）"
+ },
+ {
   "t": "大規模言語モデル(Noetra-110B)の開発：事前学習と長いコンテキストへの対応",
   "u": "https://zenn.dev/noetra_techblog/articles/8636c4606ff271",
   "a": "Noetra 大規模言語モデル開発部",
@@ -950,6 +992,34 @@
   "a": "Lightblue",
   "d": "2023-07-19",
   "s": "日本語LLMの開発（事前学習・コーパス構築）"
+ },
+ {
+  "t": "RTX 4070でQwen3.5-4Bの指示追従を42%→62.7%に伸ばした全記録",
+  "u": "https://zenn.dev/youshin/articles/syki-lite-v8-muon-release",
+  "a": "youshin",
+  "d": "2026-12-25",
+  "s": "ファインチューニング・事後学習"
+ },
+ {
+  "t": "LLM-jp-4.2 モデルの公開",
+  "u": "https://llm-jp.nii.ac.jp/blog/llm-jp-4-2-8b/",
+  "a": "児玉貴志, Yunang Wu, 清丸寛一, 目時大暉（LLM-jp）",
+  "d": "2026-12-25",
+  "s": "ファインチューニング・事後学習"
+ },
+ {
+  "t": "勾配を使わずにSarashinaの挙動は変えられるか？ LLMに重みを直接書き換えてもらった",
+  "u": "https://www.sbintuitions.co.jp/blog/entry/2026/12/23/104557",
+  "a": "樋口啓太（SB Intuitions）",
+  "d": "2026-12-23",
+  "s": "ファインチューニング・事後学習"
+ },
+ {
+  "t": "Weight Space Programming で重みを書き換えるとき、Astra は何を考えたのか",
+  "u": "https://tech-blog.abeja.asia/entry/advent-2026-day23-1",
+  "a": "中西（ABEJA）",
+  "d": "2026-12-23",
+  "s": "ファインチューニング・事後学習"
  },
  {
   "t": "2026年のLLM系論文私的5選",
@@ -1148,6 +1218,20 @@
   "s": "ファインチューニング・事後学習"
  },
  {
+  "t": "vLLM の構造化出力で JSON が閉じずに空白が続く原因と対策",
+  "u": "https://zenn.dev/moz_sec/articles/vllm-structured-output-never-end",
+  "a": "moz-sec",
+  "d": "2026-12-24",
+  "s": "LLM の推論最適化・サービング"
+ },
+ {
+  "t": "ARC-AGI-3の上位解法に学ぶLLMの推論高速化",
+  "u": "https://zenn.dev/mkj/articles/arc-agi-3-inference",
+  "a": "奥村（松尾研究所）",
+  "d": "2026-12-23",
+  "s": "LLM の推論最適化・サービング"
+ },
+ {
   "t": "LLM-jp-4.1 ドラフトモデルの公開",
   "u": "https://llm-jp.nii.ac.jp/blog/llm-jp-4-1-draft-model/",
   "a": "Yunang Wu（LLM-jp）",
@@ -1300,6 +1384,13 @@
   "a": "Aratako（松尾研究室）",
   "d": "2024-09-09",
   "s": "LLM の推論最適化・サービング"
+ },
+ {
+  "t": "『JamC-QA-V2』: 日本の文化や風習に特化した質問応答ベンチマークの拡張",
+  "u": "https://www.sbintuitions.co.jp/blog/entry/2026/12/25/170307",
+  "a": "吉田奈央, 岡照晃（SB Intuitions）",
+  "d": "2026-12-25",
+  "s": "評価・ベンチマーク"
  },
  {
   "t": "国産マルチモーダルLLMの音理解を評価するベンチマークを構築",
@@ -1610,6 +1701,13 @@
   "s": "評価・ベンチマーク"
  },
  {
+  "t": "「浴槽」と検索すると「バス」がヒットする？ OpenSearchを使ったプレスリリース検索の改善",
+  "u": "https://developers.prtimes.com/2026/12/24/opensearch-press-release-search-improvement",
+  "a": "柳龍哉（PR TIMES）",
+  "d": "2026-12-24",
+  "s": "全文検索・検索基盤"
+ },
+ {
   "t": "Query DSLは不要？ ES|QL × semantic_text でハイブリッド検索",
   "u": "https://acro-engineer.hatenablog.com/entry/2026/12/21/070000",
   "a": "shin0higuchi（株式会社アクロクエストテクノロジー）",
@@ -1769,6 +1867,41 @@
   "a": "vasilyjp（株式会社ZOZO）",
   "d": "2021-11-05",
   "s": "全文検索・検索基盤"
+ },
+ {
+  "t": "検索成功後に消える条件：行政FAQで検証するRAG回答の忠実性",
+  "u": "https://zenn.dev/nyondev/articles/govbot-faq-combined",
+  "a": "NyonDev",
+  "d": "2026-12-28",
+  "s": "検索・RAG"
+ },
+ {
+  "t": "同じモデル・同じデータでRecall@5が0.91から0.15に落ちた — 構造化データRAGで仮説を2回捨てた評価設計",
+  "u": "https://zenn.dev/tatsuya7899/articles/69_structured-rag-eval-design",
+  "a": "Tatsuya Sasaki",
+  "d": "2026-12-26",
+  "s": "検索・RAG"
+ },
+ {
+  "t": "RAGに高度なチャンキングは本当に必要か？最新手法を比較検証",
+  "u": "https://zenn.dev/softbank/articles/14b7e4987f15ee",
+  "a": "庄司（ソフトバンク）",
+  "d": "2026-12-24",
+  "s": "検索・RAG"
+ },
+ {
+  "t": "「検索するRAG」から「考えるRAG」へ。AI情報検索の新常識、PageIndexの実力とは？",
+  "u": "https://zenn.dev/otsuboyasunori/articles/41a2b341ee419d",
+  "a": "yasu",
+  "d": "2026-12-24",
+  "s": "検索・RAG"
+ },
+ {
+  "t": "社内文書RAGでベクトルDBは要るか検証したら、pgvectorのHNSW既定値がrecallを静かに落としていた",
+  "u": "https://zenn.dev/tama_program/articles/rag-vector-db-necessity",
+  "a": "tama_program",
+  "d": "2026-12-22",
+  "s": "検索・RAG"
  },
  {
   "t": "Amazon S3 Vectors のハイブリッド検索を検証 — 日本語契約書で検索精度・処理時間・コストを比較",
@@ -2058,6 +2191,13 @@
   "s": "検索・RAG"
  },
  {
+  "t": "評価駆動開発の歴史から、2 年前の「継続的評価」の取り組みを振り返る",
+  "u": "https://zenn.dev/asei/articles/history-of-evaluation-driven-development",
+  "a": "Asei Sugiyama",
+  "d": "2026-12-23",
+  "s": "LLM アプリケーション開発・運用"
+ },
+ {
   "t": "日本語強化版 Qwen4 が英字の固有名詞をカナにする問題を logit_bias プロキシで防ぐ",
   "u": "https://zenn.dev/yellowback/articles/qwen4-ja-clean-name-bias-proxy",
   "a": "ono（YellowBack）",
@@ -2224,6 +2364,13 @@
   "a": "Nguyễn Trọng Phúc（LINEヤフー株式会社）",
   "d": "2025-06-09",
   "s": "AI エージェント・MCP"
+ },
+ {
+  "t": "僕がご主人だよ ― ローカルLLM 5モデルでプロンプトインジェクションを検証した",
+  "u": "https://qiita.com/Iwao_0608/items/389159de5154180a0346",
+  "a": "Iwao_0608",
+  "d": "2026-12-25",
+  "s": "LLM の安全性・セキュリティ"
  },
  {
   "t": "AI が書いた文章の「電子透かし」は偽造できる？SynthID-Text の仕組みと偽造のリスク",
@@ -2569,6 +2716,13 @@
   "s": "テキストマイニング・トピックモデル"
  },
  {
+  "t": "日本語WebページをJSONにする2Bモデル「Yomitori-2B」を公開しました",
+  "u": "https://zenn.dev/naveed92/articles/6342b2ddc7aa2c",
+  "a": "Naveed Afzal",
+  "d": "2026-12-28",
+  "s": "情報抽出・固有表現・アノテーション"
+ },
+ {
   "t": "4Bの小型モデルでClaudeに迫る。SESメール構造化AI「Oursship-4B」の開発と高速化の記録",
   "u": "https://zenn.dev/oursship/articles/6dead33f2331a2",
   "a": "アワーズシップ",
@@ -2665,6 +2819,27 @@
   "a": "Hironsan",
   "d": "2018-05-28",
   "s": "情報抽出・固有表現・アノテーション"
+ },
+ {
+  "t": "文字数は足りていた — 化けた PDF の文字層が OCR をすり抜けて索引に入った話",
+  "u": "https://zenn.dev/shinsei99/articles/garbled-pdf-passed-as-thick-text",
+  "a": "shinsei99",
+  "d": "2026-12-28",
+  "s": "文書処理・OCR"
+ },
+ {
+  "t": "そのPDFの数値、本当に正しい？ SnowflakeのAI_PARSE_DOCUMENT読み取り結果を1セルずつ照合してみた",
+  "u": "https://zenn.dev/nttdata_tech/articles/af63dd130e8c7d",
+  "a": "yasu（NTT DATA）",
+  "d": "2026-12-24",
+  "s": "文書処理・OCR"
+ },
+ {
+  "t": "PDF を Markdown にする道具12個を、日本の統計と公開ベンチで比べた",
+  "u": "https://zenn.dev/shotanagafuchi/articles/5d9767f58230ab",
+  "a": "Shota Nagafuchi",
+  "d": "2026-12-23",
+  "s": "文書処理・OCR"
  },
  {
   "t": "RAGのための構造化、Azure Content UnderstandingはDIを超えたのか？",
@@ -2884,6 +3059,27 @@
   "s": "質問応答・知識"
  },
  {
+  "t": "辞書の語義をプロンプトに入れると翻訳が悪くなった：日英翻訳モデルを作り直した記録",
+  "u": "https://zenn.dev/ryanfarrar/articles/dc547df0e81946",
+  "a": "ryanfarrar1",
+  "d": "2026-12-26",
+  "s": "機械翻訳"
+ },
+ {
+  "t": "Gemma 4の構造を活かした小型翻訳モデル開発 : Logit蒸留からCPO, 非対称量子化まで",
+  "u": "https://zenn.dev/knowledgework/articles/2f951461067ff2",
+  "a": "Taein Kim（ナレッジワーク）",
+  "d": "2026-12-24",
+  "s": "機械翻訳"
+ },
+ {
+  "t": "PLaMo 3 Translateがうまく翻訳できない文章を探索してみた",
+  "u": "https://zenn.dev/hukuda222/articles/b9cdfd9e135078",
+  "a": "hukuda222",
+  "d": "2026-12-23",
+  "s": "機械翻訳"
+ },
+ {
   "t": "更級日記をSarashina翻訳：現代語訳で英訳も良くなる",
   "u": "https://www.sbintuitions.co.jp/blog/entry/2026/12/16/105641",
   "a": "yontiki（SB Intuitions）",
@@ -3078,6 +3274,69 @@
   "a": "taku_sid",
   "d": "2025-04-23",
   "s": "マルチモーダル・Vision-and-Language"
+ },
+ {
+  "t": "【論文サク読み 第28回】ATLAS: Agentic ASR Tuning for Research Labor Scaling",
+  "u": "https://zenn.dev/team_nishika/articles/1a938b1673c2dd",
+  "a": "渡辺（Nishika）",
+  "d": "2026-12-28",
+  "s": "音声認識・音声処理"
+ },
+ {
+  "t": "Gemini Decisionに音声を直接渡して、電話の用件を振り分けられるか",
+  "u": "https://zenn.dev/genax_corp/articles/20261222-gemini-decision-voice-agent",
+  "a": "箕輪（Gen-AX）",
+  "d": "2026-12-28",
+  "s": "音声認識・音声処理"
+ },
+ {
+  "t": "エッジ向け日本語TTSが続々登場！M5Stack CoreP4Xでベンチマークしてみた",
+  "u": "https://qiita.com/nnn112358/items/71e3ecd63e416d475bf3",
+  "a": "nnn112358",
+  "d": "2026-12-27",
+  "s": "音声認識・音声処理"
+ },
+ {
+  "t": "DeBERTa 抜きで原版並みの音質。73 MiB 単一 ONNX 日本語 TTS「KotoLite v1.0」",
+  "u": "https://zenn.dev/guangchen233/articles/7aa086316afc46",
+  "a": "GuangChen233",
+  "d": "2026-12-25",
+  "s": "音声認識・音声処理"
+ },
+ {
+  "t": "日本語ASR 13条件の精度をFLEURS test 650件で測った",
+  "u": "https://qiita.com/SatoshiGachiFujimoto/items/4d02b69d7f8ce44183f0",
+  "a": "藤本賢志",
+  "d": "2026-12-25",
+  "s": "音声認識・音声処理"
+ },
+ {
+  "t": "難読漢字を読むSakana AIの日本語TTS \"LongTail-TTS\" をDatabricksで動かし読みの正確さも測った",
+  "u": "https://zenn.dev/hiouchiy/articles/af1c5b7c3bc54c",
+  "a": "Hiroshi Ouchiyama",
+  "d": "2026-12-24",
+  "s": "音声認識・音声処理"
+ },
+ {
+  "t": "Amazon TranscribeとSpeech-to-Text（Chirp 3）で日本語の文字起こしを比べてみた",
+  "u": "https://qiita.com/masatomasato1224/items/4783cb090e0716b45257",
+  "a": "suzuki masato（エイチームライフデザイン）",
+  "d": "2026-12-24",
+  "s": "音声認識・音声処理"
+ },
+ {
+  "t": "Nano JA / Pico JA：軽量・高精度なApache 2.0日本語音声認識モデル",
+  "u": "https://zenn.dev/hkomi/articles/c9369b63688a79",
+  "a": "hKomi",
+  "d": "2026-12-23",
+  "s": "音声認識・音声処理"
+ },
+ {
+  "t": "「えー」を数えるアプリを作ったら、音声認識が「えー」を消していた話",
+  "u": "https://qiita.com/kyne6111/items/3ab9c24647727ea3e24d",
+  "a": "無川（NTTテクノクロス）",
+  "d": "2026-12-22",
+  "s": "音声認識・音声処理"
  },
  {
   "t": "1つのモデルでオフラインもリアルタイムも：NVIDIAの統合ASR Transducer【Nishika 論文サク読み 第29回】",
@@ -3465,6 +3724,27 @@
   "s": "音声認識・音声処理"
  },
  {
+  "t": "Gemini Live APIやGPT-Liveの日本語は、文字起こしと声が違うことがある",
+  "u": "https://zenn.dev/koromo_io/articles/realtime-voice-api-japanese-phone-benchmark",
+  "a": "笠原元輝（koromo）",
+  "d": "2026-12-27",
+  "s": "対話システム・音声対話"
+ },
+ {
+  "t": "第8回対話システムライブコンペティションで最優秀賞をいただいた人型ロボット店長システムの構成",
+  "u": "https://zenn.dev/tash_base/articles/dslc8-humanoid-store-manager",
+  "a": "Yusei Tashiro",
+  "d": "2026-12-23",
+  "s": "対話システム・音声対話"
+ },
+ {
+  "t": "対話の途中で届く指令に全二重音声対話モデルを追従させる",
+  "u": "https://zenn.dev/tash_base/articles/haru-mid-dialogue-directive",
+  "a": "Yusei Tashiro",
+  "d": "2026-12-22",
+  "s": "対話システム・音声対話"
+ },
+ {
   "t": "SarashinaをFull-duplex音声対話モデルにしてみた",
   "u": "https://qiita.com/Taaroo/items/a4f19f879c15c38d20d1",
   "a": "Taaroo",
@@ -3570,6 +3850,20 @@
   "s": "対話システム・音声対話"
  },
  {
+  "t": "会議の文字起こしから「えっと」をローカル LLM や軽量モデルで消すときの頼み方",
+  "u": "https://zenn.dev/fukunagajiro/articles/llm-transcript-cleanup",
+  "a": "ジロ",
+  "d": "2026-12-28",
+  "s": "生成・要約・校正"
+ },
+ {
+  "t": "文書校正業務をAIエージェントで楽にしてみた",
+  "u": "https://qiita.com/sato_guchi/items/2ab9cab61094437bca2e",
+  "a": "sato_guchi",
+  "d": "2026-12-23",
+  "s": "生成・要約・校正"
+ },
+ {
   "t": "SLMで文章を「法律らしく」直せるか",
   "u": "https://qiita.com/nit_tak/items/49767abc97ddea02707c",
   "a": "nit_tak",
@@ -3668,6 +3962,13 @@
   "s": "生成・要約・校正"
  },
  {
+  "t": "softmax の情報幾何学と dual steering - ICML 2026 論文",
+  "u": "https://zenn.dev/snaka0213/articles/1ba37de4fdc758",
+  "a": "Shinichiro NAKAMURA",
+  "d": "2026-12-23",
+  "s": "解釈性・分析・言語学的視点"
+ },
+ {
   "t": "古典的談話理論から考えるLLMのコンテキスト管理",
   "u": "https://zenn.dev/linkers/articles/269ae9b3b1458d",
   "a": "佐藤（リンカーズ）",
@@ -3743,6 +4044,13 @@
   "a": "itok_msi（k ito）",
   "d": "2018-02-08",
   "s": "解釈性・分析・言語学的視点"
+ },
+ {
+  "t": "架電音声データを現場改善につなげるまで: 生成 AI モデルを活かすための現実的な落とし所",
+  "u": "https://zenn.dev/digitalgrid/articles/841ac78fb3ab74",
+  "a": "菅沼（デジタルグリッド）",
+  "d": "2026-12-24",
+  "s": "産業応用・実務事例"
  },
  {
   "t": "シーズニーズマッチングを支える自然言語処理 ー ストックマークの NLP2026 論文のご紹介",

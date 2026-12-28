@@ -79,22 +79,7 @@ Once installed, pass a keyword or a natural language question to the `search` sk
 
 📝 The story behind this search skill is written up in [日本語NLPの発表スライド560件を整理し、Claude Codeから検索するスキル](https://zenn.dev/taishii/articles/523e4ffc13387d) (Japanese).
 
-🌐 Blog posts and web articles from companies and individual developers are collected separately in [this article list](https://github.com/taishi-i/awesome-japanese-nlp-slides/blob/main/docs/ARTICLES.en.md) (539 entries).
-
-<details>
-<summary>🎉 The Latest Additions (click to expand)</summary>
-
-Decks added to this list in the last 7 days. Each one stays here for 7 days from the day it was added.
-
-**Evaluation & Benchmarks**
-- [LLMジャッジを確かめる人のラベルは20件で足りるのか ― 選び方でkappaが0.04にも0.79にもなった話](https://speakerdeck.com/taka_aki/bounen-lt-raberu-20-ken-to-kappa-shiageban) - Takaaki Yayoi (2026-12)
-
-**Speech Recognition & Speech Processing**
-- [国際会議 Interspeech 2026 参加報告 / Interspeech 2026 Report](https://speakerdeck.com/muramasa2/kokusai-kaigi-interspeech2026-sanka-houkoku) - Masato Murata (2026-12)
-
-_Updated on 2026-12-22_
-
-</details>
+🌐 Blog posts and web articles from companies and individual developers are collected separately in [this article list](https://github.com/taishi-i/awesome-japanese-nlp-slides/blob/main/docs/ARTICLES.en.md) (583 entries).
 
 ## Getting Started / Big Picture
 

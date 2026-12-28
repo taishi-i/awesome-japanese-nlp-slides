@@ -79,22 +79,7 @@
 
 📝 這個搜尋技能背後的故事，寫在 [日本語NLPの発表スライド560件を整理し、Claude Codeから検索するスキル](https://zenn.dev/taishii/articles/523e4ffc13387d)（日文）。
 
-🌐 企業與個人開發者發布的部落格文章，另外整理於[這份文章清單](https://github.com/taishi-i/awesome-japanese-nlp-slides/blob/main/docs/ARTICLES.zh-hant.md)（539 篇）。
-
-<details>
-<summary>🎉 最近新增的投影片 （點擊展開）</summary>
-
-這是最近 7 天內加入本清單的投影片。自加入之日起，會在此顯示 7 天。
-
-**評測・基準測試**
-- [LLMジャッジを確かめる人のラベルは20件で足りるのか ― 選び方でkappaが0.04にも0.79にもなった話](https://speakerdeck.com/taka_aki/bounen-lt-raberu-20-ken-to-kappa-shiageban) - Takaaki Yayoi（2026-12）
-
-**語音辨識・語音處理**
-- [国際会議 Interspeech 2026 参加報告 / Interspeech 2026 Report](https://speakerdeck.com/muramasa2/kokusai-kaigi-interspeech2026-sanka-houkoku) - Masato Murata（2026-12）
-
-_2026-12-22 更新_
-
-</details>
+🌐 企業與個人開發者發布的部落格文章，另外整理於[這份文章清單](https://github.com/taishi-i/awesome-japanese-nlp-slides/blob/main/docs/ARTICLES.zh-hant.md)（583 篇）。
 
 ## 入門・全貌
 

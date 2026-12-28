@@ -140,6 +140,13 @@
   "blurb": "形態素解析・係り受け解析の仕組みを手を動かして理解する記事。",
   "entries": [
    {
+    "title": "「はな」は花か鼻か：Apple のトークナイザーと JMdict で日本語の単語を引く",
+    "url": "https://zenn.dev/tudoran/articles/e06d16e20c7bca",
+    "author": "Igor Tudoran",
+    "date": "2026-12-24",
+    "added": "2026-12-29"
+   },
+   {
     "title": "Lindera による日本語係り受け解析と、全文検索・テキストマイニングへの応用",
     "url": "https://zenn.dev/mosuka/articles/4a8164d318c70c",
     "author": "mosuka",
@@ -370,6 +377,27 @@
   "blurb": "IMEやかな漢字変換エンジンの自作記録。",
   "entries": [
    {
+    "title": "自作 IME の変換ミスを追ったら評価リークが見つかった話 — 自作 LM を手放して本家 KenLM trie に乗り換えるまで",
+    "url": "https://zenn.dev/kuwafu1618/articles/9a10dd62709d9a",
+    "author": "kuwafu",
+    "date": "2026-12-28",
+    "added": "2026-12-29"
+   },
+   {
+    "title": "「最中」はもなか？さいちゅう？ 漢字の読み分けはLLMより Open JTalk + tsqyomi が正確だった",
+    "url": "https://zenn.dev/yellowback/articles/kanji-reading-openjtalk-tsqyomi",
+    "author": "ono（YellowBack）",
+    "date": "2026-12-27",
+    "added": "2026-12-29"
+   },
+   {
+    "title": "Googleのmecari入門 ― 読みとピッチアクセントを推定する",
+    "url": "https://zenn.dev/tuna_takenoko/articles/google-mecari-reading",
+    "author": "ツナ",
+    "date": "2026-12-23",
+    "added": "2026-12-29"
+   },
+   {
     "title": "AI日本語IME選定記録（2026年12月時点）― Androidはスミレ、FedoraはMeltypeに落ち着いた",
     "url": "https://zenn.dev/truesunrise/articles/ai-japanese-ime-selection-202612",
     "author": "ヘリオ（truesunrise）",
@@ -526,6 +554,13 @@
   "section": "単語・文の分散表現",
   "blurb": "単語埋め込み・分散表現の仕組みと活用の解説記事。",
   "entries": [
+   {
+    "title": "Sarashina3.2v embedding: 日本語に強い国産マルチモーダル埋め込みモデル",
+    "url": "https://www.sbintuitions.co.jp/blog/entry/2026/12/24/130212",
+    "author": "小川隼斗（SB Intuitions）",
+    "date": "2026-12-24",
+    "added": "2026-12-29"
+   },
    {
     "title": "「部長が課長に報告した」と「課長が部長に報告した」は似ている？ Sarashina3 embedding で確かめてみた",
     "url": "https://qiita.com/KananK_AI/items/ab0e0855ba66889d886a",
@@ -784,6 +819,13 @@
   "blurb": "日本語LLMを実際に開発したチームの知見と、事前学習の技術記事まとめ。",
   "entries": [
    {
+    "title": "RTX4090で日本語LLMはフルスクラッチできるのか",
+    "url": "https://zenn.dev/kiakiraki/articles/4f2592ebe1c6bc",
+    "author": "あきらき",
+    "date": "2026-12-27",
+    "added": "2026-12-29"
+   },
+   {
     "title": "大規模言語モデル(Noetra-110B)の開発：事前学習と長いコンテキストへの対応",
     "url": "https://zenn.dev/noetra_techblog/articles/8636c4606ff271",
     "author": "Noetra 大規模言語モデル開発部",
@@ -981,6 +1023,34 @@
   "section": "ファインチューニング・事後学習",
   "blurb": "LoRAなどを使ったファインチューニングの入門・実践記事。",
   "entries": [
+   {
+    "title": "RTX 4070でQwen3.5-4Bの指示追従を42%→62.7%に伸ばした全記録",
+    "url": "https://zenn.dev/youshin/articles/syki-lite-v8-muon-release",
+    "author": "youshin",
+    "date": "2026-12-25",
+    "added": "2026-12-29"
+   },
+   {
+    "title": "LLM-jp-4.2 モデルの公開",
+    "url": "https://llm-jp.nii.ac.jp/blog/llm-jp-4-2-8b/",
+    "author": "児玉貴志, Yunang Wu, 清丸寛一, 目時大暉（LLM-jp）",
+    "date": "2026-12-25",
+    "added": "2026-12-29"
+   },
+   {
+    "title": "勾配を使わずにSarashinaの挙動は変えられるか？ LLMに重みを直接書き換えてもらった",
+    "url": "https://www.sbintuitions.co.jp/blog/entry/2026/12/23/104557",
+    "author": "樋口啓太（SB Intuitions）",
+    "date": "2026-12-23",
+    "added": "2026-12-29"
+   },
+   {
+    "title": "Weight Space Programming で重みを書き換えるとき、Astra は何を考えたのか",
+    "url": "https://tech-blog.abeja.asia/entry/advent-2026-day23-1",
+    "author": "中西（ABEJA）",
+    "date": "2026-12-23",
+    "added": "2026-12-29"
+   },
    {
     "title": "2026年のLLM系論文私的5選",
     "url": "https://zenn.dev/mkj/articles/d3a23f94d49e63",
@@ -1181,6 +1251,20 @@
   "blurb": "vLLMや量子化を使った推論高速化の実践記事。",
   "entries": [
    {
+    "title": "vLLM の構造化出力で JSON が閉じずに空白が続く原因と対策",
+    "url": "https://zenn.dev/moz_sec/articles/vllm-structured-output-never-end",
+    "author": "moz-sec",
+    "date": "2026-12-24",
+    "added": "2026-12-29"
+   },
+   {
+    "title": "ARC-AGI-3の上位解法に学ぶLLMの推論高速化",
+    "url": "https://zenn.dev/mkj/articles/arc-agi-3-inference",
+    "author": "奥村（松尾研究所）",
+    "date": "2026-12-23",
+    "added": "2026-12-29"
+   },
+   {
     "title": "LLM-jp-4.1 ドラフトモデルの公開",
     "url": "https://llm-jp.nii.ac.jp/blog/llm-jp-4-1-draft-model/",
     "author": "Yunang Wu（LLM-jp）",
@@ -1336,6 +1420,13 @@
   "section": "評価・ベンチマーク",
   "blurb": "JGLUEなど日本語LLMの評価手法・ベンチマークの解説記事。",
   "entries": [
+   {
+    "title": "『JamC-QA-V2』: 日本の文化や風習に特化した質問応答ベンチマークの拡張",
+    "url": "https://www.sbintuitions.co.jp/blog/entry/2026/12/25/170307",
+    "author": "吉田奈央, 岡照晃（SB Intuitions）",
+    "date": "2026-12-25",
+    "added": "2026-12-29"
+   },
    {
     "title": "国産マルチモーダルLLMの音理解を評価するベンチマークを構築",
     "url": "https://zenn.dev/noetra_techblog/articles/435e7783871f49",
@@ -1647,6 +1738,13 @@
   "blurb": "Elasticsearchなど検索基盤を日本語向けにチューニングする記事。",
   "entries": [
    {
+    "title": "「浴槽」と検索すると「バス」がヒットする？ OpenSearchを使ったプレスリリース検索の改善",
+    "url": "https://developers.prtimes.com/2026/12/24/opensearch-press-release-search-improvement",
+    "author": "柳龍哉（PR TIMES）",
+    "date": "2026-12-24",
+    "added": "2026-12-29"
+   },
+   {
     "title": "Query DSLは不要？ ES|QL × semantic_text でハイブリッド検索",
     "url": "https://acro-engineer.hatenablog.com/entry/2026/12/21/070000",
     "author": "shin0higuchi（株式会社アクロクエストテクノロジー）",
@@ -1809,6 +1907,41 @@
   "section": "検索・RAG",
   "blurb": "RAGの仕組みをゼロから実装して学ぶ記事。",
   "entries": [
+   {
+    "title": "検索成功後に消える条件：行政FAQで検証するRAG回答の忠実性",
+    "url": "https://zenn.dev/nyondev/articles/govbot-faq-combined",
+    "author": "NyonDev",
+    "date": "2026-12-28",
+    "added": "2026-12-29"
+   },
+   {
+    "title": "同じモデル・同じデータでRecall@5が0.91から0.15に落ちた — 構造化データRAGで仮説を2回捨てた評価設計",
+    "url": "https://zenn.dev/tatsuya7899/articles/69_structured-rag-eval-design",
+    "author": "Tatsuya Sasaki",
+    "date": "2026-12-26",
+    "added": "2026-12-29"
+   },
+   {
+    "title": "RAGに高度なチャンキングは本当に必要か？最新手法を比較検証",
+    "url": "https://zenn.dev/softbank/articles/14b7e4987f15ee",
+    "author": "庄司（ソフトバンク）",
+    "date": "2026-12-24",
+    "added": "2026-12-29"
+   },
+   {
+    "title": "「検索するRAG」から「考えるRAG」へ。AI情報検索の新常識、PageIndexの実力とは？",
+    "url": "https://zenn.dev/otsuboyasunori/articles/41a2b341ee419d",
+    "author": "yasu",
+    "date": "2026-12-24",
+    "added": "2026-12-29"
+   },
+   {
+    "title": "社内文書RAGでベクトルDBは要るか検証したら、pgvectorのHNSW既定値がrecallを静かに落としていた",
+    "url": "https://zenn.dev/tama_program/articles/rag-vector-db-necessity",
+    "author": "tama_program",
+    "date": "2026-12-22",
+    "added": "2026-12-29"
+   },
    {
     "title": "Amazon S3 Vectors のハイブリッド検索を検証 — 日本語契約書で検索精度・処理時間・コストを比較",
     "url": "https://zenn.dev/nttdata_tech/articles/5cbfbc3cac5857",
@@ -2100,6 +2233,13 @@
   "blurb": "プロンプトの設計・管理など、LLMプロダクト開発の実務記事。",
   "entries": [
    {
+    "title": "評価駆動開発の歴史から、2 年前の「継続的評価」の取り組みを振り返る",
+    "url": "https://zenn.dev/asei/articles/history-of-evaluation-driven-development",
+    "author": "Asei Sugiyama",
+    "date": "2026-12-23",
+    "added": "2026-12-29"
+   },
+   {
     "title": "日本語強化版 Qwen4 が英字の固有名詞をカナにする問題を logit_bias プロキシで防ぐ",
     "url": "https://zenn.dev/yellowback/articles/qwen4-ja-clean-name-bias-proxy",
     "author": "ono（YellowBack）",
@@ -2272,6 +2412,13 @@
   "section": "LLM の安全性・セキュリティ",
   "blurb": "プロンプトインジェクションなどLLM特有の脅威と対策の記事。",
   "entries": [
+   {
+    "title": "僕がご主人だよ ― ローカルLLM 5モデルでプロンプトインジェクションを検証した",
+    "url": "https://qiita.com/Iwao_0608/items/389159de5154180a0346",
+    "author": "Iwao_0608",
+    "date": "2026-12-25",
+    "added": "2026-12-29"
+   },
    {
     "title": "AI が書いた文章の「電子透かし」は偽造できる？SynthID-Text の仕組みと偽造のリスク",
     "url": "https://zenn.dev/bamboo_nova/articles/80d6e860947543",
@@ -2629,6 +2776,13 @@
   "blurb": "固有表現抽出（NER）のデータセットと実装の記事。",
   "entries": [
    {
+    "title": "日本語WebページをJSONにする2Bモデル「Yomitori-2B」を公開しました",
+    "url": "https://zenn.dev/naveed92/articles/6342b2ddc7aa2c",
+    "author": "Naveed Afzal",
+    "date": "2026-12-28",
+    "added": "2026-12-29"
+   },
+   {
     "title": "4Bの小型モデルでClaudeに迫る。SESメール構造化AI「Oursship-4B」の開発と高速化の記録",
     "url": "https://zenn.dev/oursship/articles/6dead33f2331a2",
     "author": "アワーズシップ",
@@ -2726,6 +2880,27 @@
   "section": "文書処理・OCR",
   "blurb": "帳票・請求書などをAI-OCRやLLMでデータ化する記事。",
   "entries": [
+   {
+    "title": "文字数は足りていた — 化けた PDF の文字層が OCR をすり抜けて索引に入った話",
+    "url": "https://zenn.dev/shinsei99/articles/garbled-pdf-passed-as-thick-text",
+    "author": "shinsei99",
+    "date": "2026-12-28",
+    "added": "2026-12-29"
+   },
+   {
+    "title": "そのPDFの数値、本当に正しい？ SnowflakeのAI_PARSE_DOCUMENT読み取り結果を1セルずつ照合してみた",
+    "url": "https://zenn.dev/nttdata_tech/articles/af63dd130e8c7d",
+    "author": "yasu（NTT DATA）",
+    "date": "2026-12-24",
+    "added": "2026-12-29"
+   },
+   {
+    "title": "PDF を Markdown にする道具12個を、日本の統計と公開ベンチで比べた",
+    "url": "https://zenn.dev/shotanagafuchi/articles/5d9767f58230ab",
+    "author": "Shota Nagafuchi",
+    "date": "2026-12-23",
+    "added": "2026-12-29"
+   },
    {
     "title": "RAGのための構造化、Azure Content UnderstandingはDIを超えたのか？",
     "url": "https://zenn.dev/softbank/articles/78e028e53f0776",
@@ -2949,6 +3124,27 @@
   "blurb": "機械翻訳モデルの開発・自作の記事。",
   "entries": [
    {
+    "title": "辞書の語義をプロンプトに入れると翻訳が悪くなった：日英翻訳モデルを作り直した記録",
+    "url": "https://zenn.dev/ryanfarrar/articles/dc547df0e81946",
+    "author": "ryanfarrar1",
+    "date": "2026-12-26",
+    "added": "2026-12-29"
+   },
+   {
+    "title": "Gemma 4の構造を活かした小型翻訳モデル開発 : Logit蒸留からCPO, 非対称量子化まで",
+    "url": "https://zenn.dev/knowledgework/articles/2f951461067ff2",
+    "author": "Taein Kim（ナレッジワーク）",
+    "date": "2026-12-24",
+    "added": "2026-12-29"
+   },
+   {
+    "title": "PLaMo 3 Translateがうまく翻訳できない文章を探索してみた",
+    "url": "https://zenn.dev/hukuda222/articles/b9cdfd9e135078",
+    "author": "hukuda222",
+    "date": "2026-12-23",
+    "added": "2026-12-29"
+   },
+   {
     "title": "更級日記をSarashina翻訳：現代語訳で英訳も良くなる",
     "url": "https://www.sbintuitions.co.jp/blog/entry/2026/12/16/105641",
     "author": "yontiki（SB Intuitions）",
@@ -3151,6 +3347,69 @@
   "section": "音声認識・音声処理",
   "blurb": "Whisperなど音声認識モデルの検証・活用記事。",
   "entries": [
+   {
+    "title": "【論文サク読み 第28回】ATLAS: Agentic ASR Tuning for Research Labor Scaling",
+    "url": "https://zenn.dev/team_nishika/articles/1a938b1673c2dd",
+    "author": "渡辺（Nishika）",
+    "date": "2026-12-28",
+    "added": "2026-12-29"
+   },
+   {
+    "title": "Gemini Decisionに音声を直接渡して、電話の用件を振り分けられるか",
+    "url": "https://zenn.dev/genax_corp/articles/20261222-gemini-decision-voice-agent",
+    "author": "箕輪（Gen-AX）",
+    "date": "2026-12-28",
+    "added": "2026-12-29"
+   },
+   {
+    "title": "エッジ向け日本語TTSが続々登場！M5Stack CoreP4Xでベンチマークしてみた",
+    "url": "https://qiita.com/nnn112358/items/71e3ecd63e416d475bf3",
+    "author": "nnn112358",
+    "date": "2026-12-27",
+    "added": "2026-12-29"
+   },
+   {
+    "title": "DeBERTa 抜きで原版並みの音質。73 MiB 単一 ONNX 日本語 TTS「KotoLite v1.0」",
+    "url": "https://zenn.dev/guangchen233/articles/7aa086316afc46",
+    "author": "GuangChen233",
+    "date": "2026-12-25",
+    "added": "2026-12-29"
+   },
+   {
+    "title": "日本語ASR 13条件の精度をFLEURS test 650件で測った",
+    "url": "https://qiita.com/SatoshiGachiFujimoto/items/4d02b69d7f8ce44183f0",
+    "author": "藤本賢志",
+    "date": "2026-12-25",
+    "added": "2026-12-29"
+   },
+   {
+    "title": "難読漢字を読むSakana AIの日本語TTS \"LongTail-TTS\" をDatabricksで動かし読みの正確さも測った",
+    "url": "https://zenn.dev/hiouchiy/articles/af1c5b7c3bc54c",
+    "author": "Hiroshi Ouchiyama",
+    "date": "2026-12-24",
+    "added": "2026-12-29"
+   },
+   {
+    "title": "Amazon TranscribeとSpeech-to-Text（Chirp 3）で日本語の文字起こしを比べてみた",
+    "url": "https://qiita.com/masatomasato1224/items/4783cb090e0716b45257",
+    "author": "suzuki masato（エイチームライフデザイン）",
+    "date": "2026-12-24",
+    "added": "2026-12-29"
+   },
+   {
+    "title": "Nano JA / Pico JA：軽量・高精度なApache 2.0日本語音声認識モデル",
+    "url": "https://zenn.dev/hkomi/articles/c9369b63688a79",
+    "author": "hKomi",
+    "date": "2026-12-23",
+    "added": "2026-12-29"
+   },
+   {
+    "title": "「えー」を数えるアプリを作ったら、音声認識が「えー」を消していた話",
+    "url": "https://qiita.com/kyne6111/items/3ab9c24647727ea3e24d",
+    "author": "無川（NTTテクノクロス）",
+    "date": "2026-12-22",
+    "added": "2026-12-29"
+   },
    {
     "title": "1つのモデルでオフラインもリアルタイムも：NVIDIAの統合ASR Transducer【Nishika 論文サク読み 第29回】",
     "url": "https://zenn.dev/team_nishika/articles/b17f2133a3f8a8",
@@ -3539,6 +3798,27 @@
   "blurb": "音声対話AIの開発・評価に関する実務記事。",
   "entries": [
    {
+    "title": "Gemini Live APIやGPT-Liveの日本語は、文字起こしと声が違うことがある",
+    "url": "https://zenn.dev/koromo_io/articles/realtime-voice-api-japanese-phone-benchmark",
+    "author": "笠原元輝（koromo）",
+    "date": "2026-12-27",
+    "added": "2026-12-29"
+   },
+   {
+    "title": "第8回対話システムライブコンペティションで最優秀賞をいただいた人型ロボット店長システムの構成",
+    "url": "https://zenn.dev/tash_base/articles/dslc8-humanoid-store-manager",
+    "author": "Yusei Tashiro",
+    "date": "2026-12-23",
+    "added": "2026-12-29"
+   },
+   {
+    "title": "対話の途中で届く指令に全二重音声対話モデルを追従させる",
+    "url": "https://zenn.dev/tash_base/articles/haru-mid-dialogue-directive",
+    "author": "Yusei Tashiro",
+    "date": "2026-12-22",
+    "added": "2026-12-29"
+   },
+   {
     "title": "SarashinaをFull-duplex音声対話モデルにしてみた",
     "url": "https://qiita.com/Taaroo/items/a4f19f879c15c38d20d1",
     "author": "Taaroo",
@@ -3647,6 +3927,20 @@
   "blurb": "文章生成・要約・校正を自動化する実装記事。",
   "entries": [
    {
+    "title": "会議の文字起こしから「えっと」をローカル LLM や軽量モデルで消すときの頼み方",
+    "url": "https://zenn.dev/fukunagajiro/articles/llm-transcript-cleanup",
+    "author": "ジロ",
+    "date": "2026-12-28",
+    "added": "2026-12-29"
+   },
+   {
+    "title": "文書校正業務をAIエージェントで楽にしてみた",
+    "url": "https://qiita.com/sato_guchi/items/2ab9cab61094437bca2e",
+    "author": "sato_guchi",
+    "date": "2026-12-23",
+    "added": "2026-12-29"
+   },
+   {
     "title": "SLMで文章を「法律らしく」直せるか",
     "url": "https://qiita.com/nit_tak/items/49767abc97ddea02707c",
     "author": "nit_tak",
@@ -3748,6 +4042,13 @@
   "blurb": "LLMの内部表現を解析・解釈する記事。",
   "entries": [
    {
+    "title": "softmax の情報幾何学と dual steering - ICML 2026 論文",
+    "url": "https://zenn.dev/snaka0213/articles/1ba37de4fdc758",
+    "author": "Shinichiro NAKAMURA",
+    "date": "2026-12-23",
+    "added": "2026-12-29"
+   },
+   {
     "title": "古典的談話理論から考えるLLMのコンテキスト管理",
     "url": "https://zenn.dev/linkers/articles/269ae9b3b1458d",
     "author": "佐藤（リンカーズ）",
@@ -3826,6 +4127,13 @@
   "section": "産業応用・実務事例",
   "blurb": "企業の現場でLLM・NLPを活用した実務事例の記事。",
   "entries": [
+   {
+    "title": "架電音声データを現場改善につなげるまで: 生成 AI モデルを活かすための現実的な落とし所",
+    "url": "https://zenn.dev/digitalgrid/articles/841ac78fb3ab74",
+    "author": "菅沼（デジタルグリッド）",
+    "date": "2026-12-24",
+    "added": "2026-12-29"
+   },
    {
     "title": "シーズニーズマッチングを支える自然言語処理 ー ストックマークの NLP2026 論文のご紹介",
     "url": "https://stockmark-tech.hatenablog.com/entry/2026/03/02/085617",

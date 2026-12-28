@@ -81,22 +81,7 @@ layout: default
 
 📝 [日本語NLPの発表スライド560件を整理し、Claude Codeから検索するスキル](https://zenn.dev/taishii/articles/523e4ffc13387d) で、この検索スキルを作った経緯を解説しています。
 
-🌐 企業や個人開発者が公開しているブログ記事・技術記事は[こちらの記事一覧](https://github.com/taishi-i/awesome-japanese-nlp-slides/blob/main/docs/ARTICLES.ja.md)に別途まとめています（539 件）。
-
-<details>
-<summary>🎉 最近追加されたスライド （クリックで開く）</summary>
-
-このリストに直近7日以内に追加されたスライドです。追加された日から7日間、ここに表示されます。
-
-**評価・ベンチマーク**
-- [LLMジャッジを確かめる人のラベルは20件で足りるのか ― 選び方でkappaが0.04にも0.79にもなった話](https://speakerdeck.com/taka_aki/bounen-lt-raberu-20-ken-to-kappa-shiageban) - Takaaki Yayoi（2026-12）
-
-**音声認識・音声処理**
-- [国際会議 Interspeech 2026 参加報告 / Interspeech 2026 Report](https://speakerdeck.com/muramasa2/kokusai-kaigi-interspeech2026-sanka-houkoku) - Masato Murata（2026-12）
-
-_2026-12-22 時点_
-
-</details>
+🌐 企業や個人開発者が公開しているブログ記事・技術記事は[こちらの記事一覧](https://github.com/taishi-i/awesome-japanese-nlp-slides/blob/main/docs/ARTICLES.ja.md)に別途まとめています（583 件）。
 
 ## 入門・全体像
 
